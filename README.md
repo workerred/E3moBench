@@ -1,6 +1,6 @@
 <div align="center">
  <div>
-<a href="https://github.com/workerred/E3mo-Bench"><img src="https://img.shields.io/github/stars/workerred/E3mo-Bench"/></a>
+<a href="https://github.com/workerred/E3moBench"><img src="https://img.shields.io/github/stars/workerred/E3moBench"/></a>
     <a href="https://arxiv.org/abs/2608.10796"><img src="https://img.shields.io/badge/Arxiv-2608.10796-yellow"/></a>
     <a href="https://huggingface.co/datasets/Workerred/E3mo-Bench"><img src="https://img.shields.io/badge/Data-E3moBench-green"></a>
 
