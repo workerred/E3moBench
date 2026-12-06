@@ -1,0 +1,4925 @@
+{
+  "emotion_groups": [
+    {
+      "key": "calm",
+      "variants": [
+        "calm",
+        "calming",
+        "calmness"
+      ],
+      "frequency": {
+        "evoked_dominant": 1826,
+        "evoked_all": 12186,
+        "expressed_dominant": 13239,
+        "expressed_all": 27386
+      },
+      "total_frequency": 54637,
+      "chinese": "平静的",
+      "vad": {
+        "valence": 6.89,
+        "arousal": 1.67,
+        "dominance": 7.44
+      },
+      "is_compound": false
+    },
+    {
+      "key": "attentive",
+      "variants": [
+        "attention",
+        "attentive",
+        "attentiveness"
+      ],
+      "frequency": {
+        "evoked_dominant": 19,
+        "evoked_all": 1056,
+        "expressed_dominant": 5841,
+        "expressed_all": 25149
+      },
+      "total_frequency": 32065,
+      "chinese": "专注的",
+      "vad": {
+        "valence": 6.43,
+        "arousal": 4.37,
+        "dominance": 6.62
+      },
+      "is_compound": false
+    },
+    {
+      "key": "tense",
+      "variants": [
+        "tense",
+        "tension"
+      ],
+      "frequency": {
+        "evoked_dominant": 4871,
+        "evoked_all": 10237,
+        "expressed_dominant": 199,
+        "expressed_all": 2885
+      },
+      "total_frequency": 18192,
+      "chinese": "紧张的",
+      "vad": {
+        "valence": 2.75,
+        "arousal": 5.32,
+        "dominance": 4.72
+      },
+      "is_compound": false
+    },
+    {
+      "key": "engaged",
+      "variants": [
+        "engaged",
+        "engagement",
+        "engaging"
+      ],
+      "frequency": {
+        "evoked_dominant": 133,
+        "evoked_all": 1603,
+        "expressed_dominant": 937,
+        "expressed_all": 15255
+      },
+      "total_frequency": 17928,
+      "chinese": "投入的",
+      "vad": {
+        "valence": 6.78,
+        "arousal": 5.2,
+        "dominance": 5.42
+      },
+      "is_compound": false
+    },
+    {
+      "key": "curious",
+      "variants": [
+        "curiosity",
+        "curious"
+      ],
+      "frequency": {
+        "evoked_dominant": 2530,
+        "evoked_all": 10422,
+        "expressed_dominant": 936,
+        "expressed_all": 3374
+      },
+      "total_frequency": 17262,
+      "chinese": "好奇的",
+      "vad": {
+        "valence": 6.58,
+        "arousal": 5.74,
+        "dominance": 6.88
+      },
+      "is_compound": false
+    },
+    {
+      "key": "serene",
+      "variants": [
+        "serene"
+      ],
+      "frequency": {
+        "evoked_dominant": 5166,
+        "evoked_all": 9911,
+        "expressed_dominant": 7,
+        "expressed_all": 94
+      },
+      "total_frequency": 15178,
+      "chinese": "宁静的",
+      "vad": {
+        "valence": 6.9,
+        "arousal": 4.67,
+        "dominance": 6.5
+      },
+      "is_compound": false
+    },
+    {
+      "key": "amused",
+      "variants": [
+        "amused",
+        "amusement"
+      ],
+      "frequency": {
+        "evoked_dominant": 898,
+        "evoked_all": 2595,
+        "expressed_dominant": 2340,
+        "expressed_all": 6228
+      },
+      "total_frequency": 12061,
+      "chinese": "被逗乐的",
+      "vad": {
+        "valence": 7.05,
+        "arousal": 4.27,
+        "dominance": 5.93
+      },
+      "is_compound": false
+    },
+    {
+      "key": "concerned",
+      "variants": [
+        "concern",
+        "concerned"
+      ],
+      "frequency": {
+        "evoked_dominant": 290,
+        "evoked_all": 1545,
+        "expressed_dominant": 1623,
+        "expressed_all": 7871
+      },
+      "total_frequency": 11329,
+      "chinese": "担忧的",
+      "vad": {
+        "valence": 4.61,
+        "arousal": 3.95,
+        "dominance": 4.61
+      },
+      "is_compound": false
+    },
+    {
+      "key": "anticipation",
+      "variants": [
+        "anticipated",
+        "anticipation"
+      ],
+      "frequency": {
+        "evoked_dominant": 1594,
+        "evoked_all": 6373,
+        "expressed_dominant": 129,
+        "expressed_all": 239
+      },
+      "total_frequency": 8335,
+      "chinese": "期待",
+      "vad": {
+        "valence": 5.26,
+        "arousal": 5.39,
+        "dominance": 5.53
+      },
+      "is_compound": false
+    },
+    {
+      "key": "surprised",
+      "variants": [
+        "surprise",
+        "surprised"
+      ],
+      "frequency": {
+        "evoked_dominant": 104,
+        "evoked_all": 781,
+        "expressed_dominant": 1879,
+        "expressed_all": 4676
+      },
+      "total_frequency": 7440,
+      "chinese": "惊讶的",
+      "vad": {
+        "valence": 6.57,
+        "arousal": 5.95,
+        "dominance": 4.72
+      },
+      "is_compound": false
+    },
+    {
+      "key": "awed",
+      "variants": [
+        "awe",
+        "awed"
+      ],
+      "frequency": {
+        "evoked_dominant": 2257,
+        "evoked_all": 4630,
+        "expressed_dominant": 28,
+        "expressed_all": 87
+      },
+      "total_frequency": 7002,
+      "chinese": "敬畏的",
+      "vad": {
+        "valence": 6.05,
+        "arousal": 4.21,
+        "dominance": 6.0
+      },
+      "is_compound": false
+    },
+    {
+      "key": "alert",
+      "variants": [
+        "alert",
+        "alertness"
+      ],
+      "frequency": {
+        "evoked_dominant": 189,
+        "evoked_all": 3192,
+        "expressed_dominant": 537,
+        "expressed_all": 2227
+      },
+      "total_frequency": 6145,
+      "chinese": "警觉的",
+      "vad": {
+        "valence": 5.38,
+        "arousal": 5.14,
+        "dominance": 6.58
+      },
+      "is_compound": false
+    },
+    {
+      "key": "exciting",
+      "variants": [
+        "excite",
+        "excited",
+        "excitement",
+        "exciting"
+      ],
+      "frequency": {
+        "evoked_dominant": 920,
+        "evoked_all": 4007,
+        "expressed_dominant": 151,
+        "expressed_all": 680
+      },
+      "total_frequency": 5758,
+      "chinese": "令人兴奋的",
+      "vad": {
+        "valence": 7.95,
+        "arousal": 6.95,
+        "dominance": 7.21
+      },
+      "is_compound": false
+    },
+    {
+      "key": "serious",
+      "variants": [
+        "serious",
+        "seriousness"
+      ],
+      "frequency": {
+        "evoked_dominant": 14,
+        "evoked_all": 197,
+        "expressed_dominant": 503,
+        "expressed_all": 3560
+      },
+      "total_frequency": 4274,
+      "chinese": "严肃的",
+      "vad": {
+        "valence": 5.88,
+        "arousal": 4.05,
+        "dominance": 5.67
+      },
+      "is_compound": false
+    },
+    {
+      "key": "serenity",
+      "variants": [
+        "serenity"
+      ],
+      "frequency": {
+        "evoked_dominant": 1996,
+        "evoked_all": 2082,
+        "expressed_dominant": 1,
+        "expressed_all": 2
+      },
+      "total_frequency": 4081,
+      "chinese": "宁静",
+      "vad": {
+        "valence": 7.75,
+        "arousal": 2.95,
+        "dominance": 5.97
+      },
+      "is_compound": false
+    },
+    {
+      "key": "peaceful",
+      "variants": [
+        "peace",
+        "peaceful",
+        "peacefulness"
+      ],
+      "frequency": {
+        "evoked_dominant": 94,
+        "evoked_all": 3829,
+        "expressed_dominant": 0,
+        "expressed_all": 18
+      },
+      "total_frequency": 3941,
+      "chinese": "平和的",
+      "vad": {
+        "valence": 8.0,
+        "arousal": 4.38,
+        "dominance": 6.84
+      },
+      "is_compound": false
+    },
+    {
+      "key": "frustrated",
+      "variants": [
+        "frustrated",
+        "frustration"
+      ],
+      "frequency": {
+        "evoked_dominant": 36,
+        "evoked_all": 139,
+        "expressed_dominant": 947,
+        "expressed_all": 2702
+      },
+      "total_frequency": 3824,
+      "chinese": "沮丧的",
+      "vad": {
+        "valence": 2.55,
+        "arousal": 5.4,
+        "dominance": 3.85
+      },
+      "is_compound": false
+    },
+    {
+      "key": "melancholy",
+      "variants": [
+        "melancholic",
+        "melancholy"
+      ],
+      "frequency": {
+        "evoked_dominant": 556,
+        "evoked_all": 1744,
+        "expressed_dominant": 332,
+        "expressed_all": 918
+      },
+      "total_frequency": 3550,
+      "chinese": "忧郁",
+      "vad": {
+        "valence": 3.74,
+        "arousal": 4.13,
+        "dominance": 3.96
+      },
+      "is_compound": false
+    },
+    {
+      "key": "tender",
+      "variants": [
+        "tender",
+        "tenderness"
+      ],
+      "frequency": {
+        "evoked_dominant": 496,
+        "evoked_all": 2265,
+        "expressed_dominant": 73,
+        "expressed_all": 518
+      },
+      "total_frequency": 3352,
+      "chinese": "温柔的",
+      "vad": {
+        "valence": 6.47,
+        "arousal": 3.22,
+        "dominance": 5.85
+      },
+      "is_compound": false
+    },
+    {
+      "key": "satisfied",
+      "variants": [
+        "satisfaction",
+        "satisfied"
+      ],
+      "frequency": {
+        "evoked_dominant": 304,
+        "evoked_all": 1955,
+        "expressed_dominant": 134,
+        "expressed_all": 774
+      },
+      "total_frequency": 3167,
+      "chinese": "满意的",
+      "vad": {
+        "valence": 7.16,
+        "arousal": 3.95,
+        "dominance": 6.26
+      },
+      "is_compound": false
+    },
+    {
+      "key": "resignation",
+      "variants": [
+        "resignation"
+      ],
+      "frequency": {
+        "evoked_dominant": 6,
+        "evoked_all": 27,
+        "expressed_dominant": 1033,
+        "expressed_all": 1971
+      },
+      "total_frequency": 3037,
+      "chinese": "顺从",
+      "vad": {
+        "valence": 4.19,
+        "arousal": 4.7,
+        "dominance": 5.19
+      },
+      "is_compound": false
+    },
+    {
+      "key": "playful",
+      "variants": [
+        "playful",
+        "playfulness"
+      ],
+      "frequency": {
+        "evoked_dominant": 31,
+        "evoked_all": 1443,
+        "expressed_dominant": 104,
+        "expressed_all": 1432
+      },
+      "total_frequency": 3010,
+      "chinese": "顽皮的",
+      "vad": {
+        "valence": 7.63,
+        "arousal": 5.89,
+        "dominance": 6.81
+      },
+      "is_compound": false
+    },
+    {
+      "key": "exhilarating",
+      "variants": [
+        "exhilarated",
+        "exhilarating",
+        "exhilaration"
+      ],
+      "frequency": {
+        "evoked_dominant": 938,
+        "evoked_all": 1667,
+        "expressed_dominant": 11,
+        "expressed_all": 43
+      },
+      "total_frequency": 2659,
+      "chinese": "令人振奋的",
+      "vad": {
+        "valence": 7.39,
+        "arousal": 6.83,
+        "dominance": 5.76
+      },
+      "is_compound": false
+    },
+    {
+      "key": "joyful",
+      "variants": [
+        "joy",
+        "joyful"
+      ],
+      "frequency": {
+        "evoked_dominant": 442,
+        "evoked_all": 1508,
+        "expressed_dominant": 139,
+        "expressed_all": 422
+      },
+      "total_frequency": 2511,
+      "chinese": "快乐的",
+      "vad": {
+        "valence": 8.21,
+        "arousal": 5.53,
+        "dominance": 7.05
+      },
+      "is_compound": false
+    },
+    {
+      "key": "warm",
+      "variants": [
+        "warm",
+        "warmness"
+      ],
+      "frequency": {
+        "evoked_dominant": 0,
+        "evoked_all": 694,
+        "expressed_dominant": 36,
+        "expressed_all": 1747
+      },
+      "total_frequency": 2477,
+      "chinese": "温暖的",
+      "vad": {
+        "valence": 7.5,
+        "arousal": 3.35,
+        "dominance": 6.33
+      },
+      "is_compound": false
+    },
+    {
+      "key": "confidence",
+      "variants": [
+        "confidence",
+        "confident"
+      ],
+      "frequency": {
+        "evoked_dominant": 53,
+        "evoked_all": 292,
+        "expressed_dominant": 360,
+        "expressed_all": 1744
+      },
+      "total_frequency": 2449,
+      "chinese": "自信",
+      "vad": {
+        "valence": 6.71,
+        "arousal": 4.04,
+        "dominance": 6.5
+      },
+      "is_compound": false
+    },
+    {
+      "key": "sad",
+      "variants": [
+        "sad",
+        "sadness"
+      ],
+      "frequency": {
+        "evoked_dominant": 37,
+        "evoked_all": 171,
+        "expressed_dominant": 598,
+        "expressed_all": 1629
+      },
+      "total_frequency": 2435,
+      "chinese": "悲伤的",
+      "vad": {
+        "valence": 2.1,
+        "arousal": 3.49,
+        "dominance": 3.84
+      },
+      "is_compound": false
+    },
+    {
+      "key": "alarm",
+      "variants": [
+        "alarm",
+        "alarmed"
+      ],
+      "frequency": {
+        "evoked_dominant": 40,
+        "evoked_all": 444,
+        "expressed_dominant": 377,
+        "expressed_all": 1538
+      },
+      "total_frequency": 2399,
+      "chinese": "警觉的",
+      "vad": {
+        "valence": 3.86,
+        "arousal": 6.85,
+        "dominance": 6.58
+      },
+      "is_compound": false
+    },
+    {
+      "key": "wonder",
+      "variants": [
+        "wonder",
+        "wondering"
+      ],
+      "frequency": {
+        "evoked_dominant": 260,
+        "evoked_all": 2058,
+        "expressed_dominant": 9,
+        "expressed_all": 58
+      },
+      "total_frequency": 2385,
+      "chinese": "惊奇",
+      "vad": {
+        "valence": 6.68,
+        "arousal": 4.38,
+        "dominance": 6.44
+      },
+      "is_compound": false
+    },
+    {
+      "key": "distress",
+      "variants": [
+        "distress"
+      ],
+      "frequency": {
+        "evoked_dominant": 6,
+        "evoked_all": 100,
+        "expressed_dominant": 537,
+        "expressed_all": 1730
+      },
+      "total_frequency": 2373,
+      "chinese": "痛苦",
+      "vad": {
+        "valence": 3.25,
+        "arousal": 4.0,
+        "dominance": 3.9
+      },
+      "is_compound": false
+    },
+    {
+      "key": "subdued",
+      "variants": [
+        "subdued"
+      ],
+      "frequency": {
+        "evoked_dominant": 3,
+        "evoked_all": 197,
+        "expressed_dominant": 33,
+        "expressed_all": 1923
+      },
+      "total_frequency": 2156,
+      "chinese": "低沉的",
+      "vad": {
+        "valence": 3.58,
+        "arousal": 2.95,
+        "dominance": 4.57
+      },
+      "is_compound": false
+    },
+    {
+      "key": "warmth",
+      "variants": [
+        "warmth"
+      ],
+      "frequency": {
+        "evoked_dominant": 173,
+        "evoked_all": 1297,
+        "expressed_dominant": 146,
+        "expressed_all": 472
+      },
+      "total_frequency": 2088,
+      "chinese": "温暖的",
+      "vad": {
+        "valence": 7.53,
+        "arousal": 4.33,
+        "dominance": 6.32
+      },
+      "is_compound": false
+    },
+    {
+      "key": "sorrowful",
+      "variants": [
+        "sorrow",
+        "sorrowful"
+      ],
+      "frequency": {
+        "evoked_dominant": 20,
+        "evoked_all": 136,
+        "expressed_dominant": 557,
+        "expressed_all": 1324
+      },
+      "total_frequency": 2037,
+      "chinese": "悲伤的",
+      "vad": {
+        "valence": 3.43,
+        "arousal": 3.64,
+        "dominance": 4.11
+      },
+      "is_compound": false
+    },
+    {
+      "key": "appreciative",
+      "variants": [
+        "appreciation",
+        "appreciative"
+      ],
+      "frequency": {
+        "evoked_dominant": 37,
+        "evoked_all": 1176,
+        "expressed_dominant": 171,
+        "expressed_all": 640
+      },
+      "total_frequency": 2024,
+      "chinese": "欣赏的",
+      "vad": {
+        "valence": 7.14,
+        "arousal": 4.35,
+        "dominance": 6.9
+      },
+      "is_compound": false
+    },
+    {
+      "key": "angry",
+      "variants": [
+        "anger",
+        "angered",
+        "angry"
+      ],
+      "frequency": {
+        "evoked_dominant": 2,
+        "evoked_all": 8,
+        "expressed_dominant": 677,
+        "expressed_all": 1227
+      },
+      "total_frequency": 1914,
+      "chinese": "愤怒的",
+      "vad": {
+        "valence": 2.53,
+        "arousal": 6.2,
+        "dominance": 4.11
+      },
+      "is_compound": false
+    },
+    {
+      "key": "fearful",
+      "variants": [
+        "fear",
+        "fearful"
+      ],
+      "frequency": {
+        "evoked_dominant": 19,
+        "evoked_all": 230,
+        "expressed_dominant": 409,
+        "expressed_all": 1179
+      },
+      "total_frequency": 1837,
+      "chinese": "害怕的",
+      "vad": {
+        "valence": 2.66,
+        "arousal": 5.45,
+        "dominance": 3.12
+      },
+      "is_compound": false
+    },
+    {
+      "key": "solemn",
+      "variants": [
+        "solemn",
+        "solemnity"
+      ],
+      "frequency": {
+        "evoked_dominant": 73,
+        "evoked_all": 838,
+        "expressed_dominant": 182,
+        "expressed_all": 647
+      },
+      "total_frequency": 1740,
+      "chinese": "庄严的",
+      "vad": {
+        "valence": 4.66,
+        "arousal": 2.9,
+        "dominance": 5.92
+      },
+      "is_compound": false
+    },
+    {
+      "key": "tranquil",
+      "variants": [
+        "tranquil"
+      ],
+      "frequency": {
+        "evoked_dominant": 119,
+        "evoked_all": 1485,
+        "expressed_dominant": 1,
+        "expressed_all": 27
+      },
+      "total_frequency": 1632,
+      "chinese": "宁静的",
+      "vad": {
+        "valence": 7.11,
+        "arousal": 2.61,
+        "dominance": 5.94
+      },
+      "is_compound": false
+    },
+    {
+      "key": "delighted",
+      "variants": [
+        "delight",
+        "delighted"
+      ],
+      "frequency": {
+        "evoked_dominant": 145,
+        "evoked_all": 908,
+        "expressed_dominant": 81,
+        "expressed_all": 497
+      },
+      "total_frequency": 1631,
+      "chinese": "高兴的",
+      "vad": {
+        "valence": 7.74,
+        "arousal": 5.0,
+        "dominance": 6.22
+      },
+      "is_compound": false
+    },
+    {
+      "key": "apprehensive",
+      "variants": [
+        "apprehension",
+        "apprehensive"
+      ],
+      "frequency": {
+        "evoked_dominant": 14,
+        "evoked_all": 210,
+        "expressed_dominant": 395,
+        "expressed_all": 1004
+      },
+      "total_frequency": 1623,
+      "chinese": "忧虑的",
+      "vad": {
+        "valence": 3.32,
+        "arousal": 4.77,
+        "dominance": 4.64
+      },
+      "is_compound": false
+    },
+    {
+      "key": "determination",
+      "variants": [
+        "determination"
+      ],
+      "frequency": {
+        "evoked_dominant": 94,
+        "evoked_all": 193,
+        "expressed_dominant": 555,
+        "expressed_all": 738
+      },
+      "total_frequency": 1580,
+      "chinese": "决心",
+      "vad": {
+        "valence": 7.58,
+        "arousal": 5.52,
+        "dominance": 7.06
+      },
+      "is_compound": false
+    },
+    {
+      "key": "shock",
+      "variants": [
+        "shock",
+        "shocked"
+      ],
+      "frequency": {
+        "evoked_dominant": 40,
+        "evoked_all": 150,
+        "expressed_dominant": 309,
+        "expressed_all": 1072
+      },
+      "total_frequency": 1571,
+      "chinese": "震惊",
+      "vad": {
+        "valence": 3.9,
+        "arousal": 5.95,
+        "dominance": 5.79
+      },
+      "is_compound": false
+    },
+    {
+      "key": "detached",
+      "variants": [
+        "detached",
+        "detachment"
+      ],
+      "frequency": {
+        "evoked_dominant": 33,
+        "evoked_all": 428,
+        "expressed_dominant": 99,
+        "expressed_all": 972
+      },
+      "total_frequency": 1532,
+      "chinese": "疏离的",
+      "vad": {
+        "valence": 3.65,
+        "arousal": 3.6,
+        "dominance": 4.95
+      },
+      "is_compound": false
+    },
+    {
+      "key": "vulnerability",
+      "variants": [
+        "vulnerability"
+      ],
+      "frequency": {
+        "evoked_dominant": 19,
+        "evoked_all": 424,
+        "expressed_dominant": 122,
+        "expressed_all": 966
+      },
+      "total_frequency": 1531,
+      "chinese": "脆弱",
+      "vad": {
+        "valence": 3.42,
+        "arousal": 4.65,
+        "dominance": 3.75
+      },
+      "is_compound": false
+    },
+    {
+      "key": "vulnerable",
+      "variants": [
+        "vulnerable"
+      ],
+      "frequency": {
+        "evoked_dominant": 0,
+        "evoked_all": 210,
+        "expressed_dominant": 190,
+        "expressed_all": 1128
+      },
+      "total_frequency": 1528,
+      "chinese": "脆弱的",
+      "vad": {
+        "valence": 3.57,
+        "arousal": 4.5,
+        "dominance": 3.05
+      },
+      "is_compound": false
+    },
+    {
+      "key": "nostalgic",
+      "variants": [
+        "nostalgic"
+      ],
+      "frequency": {
+        "evoked_dominant": 27,
+        "evoked_all": 1292,
+        "expressed_dominant": 27,
+        "expressed_all": 83
+      },
+      "total_frequency": 1429,
+      "chinese": "怀旧的",
+      "vad": {
+        "valence": 6.68,
+        "arousal": 4.37,
+        "dominance": 5.05
+      },
+      "is_compound": false
+    },
+    {
+      "key": "fascination",
+      "variants": [
+        "fascination"
+      ],
+      "frequency": {
+        "evoked_dominant": 229,
+        "evoked_all": 1167,
+        "expressed_dominant": 3,
+        "expressed_all": 6
+      },
+      "total_frequency": 1405,
+      "chinese": "着迷的",
+      "vad": {
+        "valence": 7.25,
+        "arousal": 5.08,
+        "dominance": 6.0
+      },
+      "is_compound": false
+    },
+    {
+      "key": "admiration",
+      "variants": [
+        "admiration"
+      ],
+      "frequency": {
+        "evoked_dominant": 217,
+        "evoked_all": 990,
+        "expressed_dominant": 68,
+        "expressed_all": 117
+      },
+      "total_frequency": 1392,
+      "chinese": "钦佩",
+      "vad": {
+        "valence": 7.58,
+        "arousal": 5.52,
+        "dominance": 6.11
+      },
+      "is_compound": false
+    },
+    {
+      "key": "anxiety",
+      "variants": [
+        "anxiety",
+        "anxiousness"
+      ],
+      "frequency": {
+        "evoked_dominant": 103,
+        "evoked_all": 668,
+        "expressed_dominant": 146,
+        "expressed_all": 451
+      },
+      "total_frequency": 1368,
+      "chinese": "焦虑",
+      "vad": {
+        "valence": 2.38,
+        "arousal": 4.78,
+        "dominance": 3.39
+      },
+      "is_compound": false
+    },
+    {
+      "key": "irritation",
+      "variants": [
+        "irritated",
+        "irritation"
+      ],
+      "frequency": {
+        "evoked_dominant": 33,
+        "evoked_all": 135,
+        "expressed_dominant": 225,
+        "expressed_all": 948
+      },
+      "total_frequency": 1341,
+      "chinese": "恼怒",
+      "vad": {
+        "valence": 3.38,
+        "arousal": 5.5,
+        "dominance": 4.35
+      },
+      "is_compound": false
+    },
+    {
+      "key": "disbelief",
+      "variants": [
+        "disbelief"
+      ],
+      "frequency": {
+        "evoked_dominant": 0,
+        "evoked_all": 9,
+        "expressed_dominant": 211,
+        "expressed_all": 1035
+      },
+      "total_frequency": 1255,
+      "chinese": "难以置信的",
+      "vad": {
+        "valence": 4.21,
+        "arousal": 5.58,
+        "dominance": 5.22
+      },
+      "is_compound": false
+    },
+    {
+      "key": "uneasy",
+      "variants": [
+        "uneasiness",
+        "uneasy"
+      ],
+      "frequency": {
+        "evoked_dominant": 14,
+        "evoked_all": 860,
+        "expressed_dominant": 14,
+        "expressed_all": 357
+      },
+      "total_frequency": 1245,
+      "chinese": "不安的",
+      "vad": {
+        "valence": 2.86,
+        "arousal": 4.48,
+        "dominance": 3.82
+      },
+      "is_compound": false
+    },
+    {
+      "key": "intense",
+      "variants": [
+        "intense",
+        "intensity"
+      ],
+      "frequency": {
+        "evoked_dominant": 30,
+        "evoked_all": 556,
+        "expressed_dominant": 31,
+        "expressed_all": 544
+      },
+      "total_frequency": 1161,
+      "chinese": "强烈的",
+      "vad": {
+        "valence": 5.65,
+        "arousal": 6.6,
+        "dominance": 5.57
+      },
+      "is_compound": false
+    },
+    {
+      "key": "affection",
+      "variants": [
+        "affection"
+      ],
+      "frequency": {
+        "evoked_dominant": 60,
+        "evoked_all": 502,
+        "expressed_dominant": 243,
+        "expressed_all": 342
+      },
+      "total_frequency": 1147,
+      "chinese": "深情的",
+      "vad": {
+        "valence": 7.89,
+        "arousal": 5.64,
+        "dominance": 6.6
+      },
+      "is_compound": false
+    },
+    {
+      "key": "weary",
+      "variants": [
+        "wearied",
+        "weariness",
+        "weary"
+      ],
+      "frequency": {
+        "evoked_dominant": 1,
+        "evoked_all": 23,
+        "expressed_dominant": 48,
+        "expressed_all": 1018
+      },
+      "total_frequency": 1090,
+      "chinese": "疲倦的",
+      "vad": {
+        "valence": 3.25,
+        "arousal": 2.9,
+        "dominance": 4.55
+      },
+      "is_compound": false
+    },
+    {
+      "key": "confused",
+      "variants": [
+        "confused",
+        "confusion"
+      ],
+      "frequency": {
+        "evoked_dominant": 5,
+        "evoked_all": 48,
+        "expressed_dominant": 245,
+        "expressed_all": 770
+      },
+      "total_frequency": 1068,
+      "chinese": "困惑的",
+      "vad": {
+        "valence": 3.11,
+        "arousal": 4.28,
+        "dominance": 4.13
+      },
+      "is_compound": false
+    },
+    {
+      "key": "contentment",
+      "variants": [
+        "contentment"
+      ],
+      "frequency": {
+        "evoked_dominant": 58,
+        "evoked_all": 325,
+        "expressed_dominant": 228,
+        "expressed_all": 442
+      },
+      "total_frequency": 1053,
+      "chinese": "满足",
+      "vad": {
+        "valence": 6.62,
+        "arousal": 4.6,
+        "dominance": 6.58
+      },
+      "is_compound": false
+    },
+    {
+      "key": "relaxed",
+      "variants": [
+        "relaxed"
+      ],
+      "frequency": {
+        "evoked_dominant": 10,
+        "evoked_all": 512,
+        "expressed_dominant": 8,
+        "expressed_all": 519
+      },
+      "total_frequency": 1049,
+      "chinese": "放松的",
+      "vad": {
+        "valence": 7.25,
+        "arousal": 2.49,
+        "dominance": 7.09
+      },
+      "is_compound": false
+    },
+    {
+      "key": "discomfort",
+      "variants": [
+        "discomfort",
+        "discomforted"
+      ],
+      "frequency": {
+        "evoked_dominant": 39,
+        "evoked_all": 360,
+        "expressed_dominant": 131,
+        "expressed_all": 505
+      },
+      "total_frequency": 1035,
+      "chinese": "不适",
+      "vad": {
+        "valence": 2.84,
+        "arousal": 4.43,
+        "dominance": 3.55
+      },
+      "is_compound": false
+    },
+    {
+      "key": "affectionate",
+      "variants": [
+        "affectionate"
+      ],
+      "frequency": {
+        "evoked_dominant": 0,
+        "evoked_all": 367,
+        "expressed_dominant": 17,
+        "expressed_all": 598
+      },
+      "total_frequency": 982,
+      "chinese": "深情的",
+      "vad": {
+        "valence": 7.23,
+        "arousal": 4.77,
+        "dominance": 6.9
+      },
+      "is_compound": false
+    },
+    {
+      "key": "nostalgia",
+      "variants": [
+        "nostalgia"
+      ],
+      "frequency": {
+        "evoked_dominant": 283,
+        "evoked_all": 640,
+        "expressed_dominant": 10,
+        "expressed_all": 17
+      },
+      "total_frequency": 950,
+      "chinese": "怀旧",
+      "vad": {
+        "valence": 6.65,
+        "arousal": 4.38,
+        "dominance": 5.36
+      },
+      "is_compound": false
+    },
+    {
+      "key": "dread",
+      "variants": [
+        "dread"
+      ],
+      "frequency": {
+        "evoked_dominant": 217,
+        "evoked_all": 596,
+        "expressed_dominant": 16,
+        "expressed_all": 111
+      },
+      "total_frequency": 940,
+      "chinese": "恐惧",
+      "vad": {
+        "valence": 3.0,
+        "arousal": 4.5,
+        "dominance": 3.62
+      },
+      "is_compound": false
+    },
+    {
+      "key": "content",
+      "variants": [
+        "content",
+        "contented"
+      ],
+      "frequency": {
+        "evoked_dominant": 0,
+        "evoked_all": 254,
+        "expressed_dominant": 54,
+        "expressed_all": 607
+      },
+      "total_frequency": 915,
+      "chinese": "满足的",
+      "vad": {
+        "valence": 6.7,
+        "arousal": 3.17,
+        "dominance": 5.92
+      },
+      "is_compound": false
+    },
+    {
+      "key": "intimacy",
+      "variants": [
+        "intimacy"
+      ],
+      "frequency": {
+        "evoked_dominant": 40,
+        "evoked_all": 768,
+        "expressed_dominant": 16,
+        "expressed_all": 52
+      },
+      "total_frequency": 876,
+      "chinese": "亲密的",
+      "vad": {
+        "valence": 7.0,
+        "arousal": 6.0,
+        "dominance": 6.59
+      },
+      "is_compound": false
+    },
+    {
+      "key": "grief",
+      "variants": [
+        "grief"
+      ],
+      "frequency": {
+        "evoked_dominant": 13,
+        "evoked_all": 55,
+        "expressed_dominant": 197,
+        "expressed_all": 557
+      },
+      "total_frequency": 822,
+      "chinese": "悲伤",
+      "vad": {
+        "valence": 2.33,
+        "arousal": 4.95,
+        "dominance": 3.26
+      },
+      "is_compound": false
+    },
+    {
+      "key": "startled",
+      "variants": [
+        "startled"
+      ],
+      "frequency": {
+        "evoked_dominant": 3,
+        "evoked_all": 53,
+        "expressed_dominant": 91,
+        "expressed_all": 659
+      },
+      "total_frequency": 806,
+      "chinese": "受惊的",
+      "vad": {
+        "valence": 4.53,
+        "arousal": 5.67,
+        "dominance": 3.43
+      },
+      "is_compound": false
+    },
+    {
+      "key": "anxious",
+      "variants": [
+        "anxious"
+      ],
+      "frequency": {
+        "evoked_dominant": 4,
+        "evoked_all": 178,
+        "expressed_dominant": 111,
+        "expressed_all": 511
+      },
+      "total_frequency": 804,
+      "chinese": "焦虑的",
+      "vad": {
+        "valence": 3.8,
+        "arousal": 6.2,
+        "dominance": 4.15
+      },
+      "is_compound": false
+    },
+    {
+      "key": "disappointed",
+      "variants": [
+        "disappointed",
+        "disappointment"
+      ],
+      "frequency": {
+        "evoked_dominant": 3,
+        "evoked_all": 21,
+        "expressed_dominant": 154,
+        "expressed_all": 559
+      },
+      "total_frequency": 737,
+      "chinese": "失望的",
+      "vad": {
+        "valence": 2.65,
+        "arousal": 4.47,
+        "dominance": 4.08
+      },
+      "is_compound": false
+    },
+    {
+      "key": "grateful",
+      "variants": [
+        "grateful",
+        "gratitude"
+      ],
+      "frequency": {
+        "evoked_dominant": 10,
+        "evoked_all": 102,
+        "expressed_dominant": 179,
+        "expressed_all": 430
+      },
+      "total_frequency": 721,
+      "chinese": "感恩的",
+      "vad": {
+        "valence": 7.5,
+        "arousal": 4.29,
+        "dominance": 7.0
+      },
+      "is_compound": false
+    },
+    {
+      "key": "concentration",
+      "variants": [
+        "concentration"
+      ],
+      "frequency": {
+        "evoked_dominant": 158,
+        "evoked_all": 341,
+        "expressed_dominant": 92,
+        "expressed_all": 121
+      },
+      "total_frequency": 712,
+      "chinese": "专注的",
+      "vad": {
+        "valence": 5.45,
+        "arousal": 4.0,
+        "dominance": 6.63
+      },
+      "is_compound": false
+    },
+    {
+      "key": "cheerful",
+      "variants": [
+        "cheer",
+        "cheerful",
+        "cheerfulness"
+      ],
+      "frequency": {
+        "evoked_dominant": 26,
+        "evoked_all": 349,
+        "expressed_dominant": 48,
+        "expressed_all": 274
+      },
+      "total_frequency": 697,
+      "chinese": "欢快的",
+      "vad": {
+        "valence": 8.0,
+        "arousal": 5.76,
+        "dominance": 7.32
+      },
+      "is_compound": false
+    },
+    {
+      "key": "thrill",
+      "variants": [
+        "thrill",
+        "thrilled"
+      ],
+      "frequency": {
+        "evoked_dominant": 77,
+        "evoked_all": 554,
+        "expressed_dominant": 0,
+        "expressed_all": 1
+      },
+      "total_frequency": 632,
+      "chinese": "兴奋的",
+      "vad": {
+        "valence": 7.37,
+        "arousal": 7.19,
+        "dominance": 6.09
+      },
+      "is_compound": false
+    },
+    {
+      "key": "anguished",
+      "variants": [
+        "anguish",
+        "anguished"
+      ],
+      "frequency": {
+        "evoked_dominant": 3,
+        "evoked_all": 6,
+        "expressed_dominant": 135,
+        "expressed_all": 470
+      },
+      "total_frequency": 614,
+      "chinese": "痛苦的",
+      "vad": {
+        "valence": 2.78,
+        "arousal": 4.79,
+        "dominance": 2.88
+      },
+      "is_compound": false
+    },
+    {
+      "key": "fatigued",
+      "variants": [
+        "fatigue",
+        "fatigued"
+      ],
+      "frequency": {
+        "evoked_dominant": 2,
+        "evoked_all": 4,
+        "expressed_dominant": 62,
+        "expressed_all": 522
+      },
+      "total_frequency": 590,
+      "chinese": "疲惫的",
+      "vad": {
+        "valence": 2.89,
+        "arousal": 3.78,
+        "dominance": 4.33
+      },
+      "is_compound": false
+    },
+    {
+      "key": "relief",
+      "variants": [
+        "relief",
+        "relieved"
+      ],
+      "frequency": {
+        "evoked_dominant": 20,
+        "evoked_all": 159,
+        "expressed_dominant": 91,
+        "expressed_all": 314
+      },
+      "total_frequency": 584,
+      "chinese": "放心",
+      "vad": {
+        "valence": 6.63,
+        "arousal": 4.42,
+        "dominance": 5.64
+      },
+      "is_compound": false
+    },
+    {
+      "key": "regretful",
+      "variants": [
+        "regret",
+        "regretful"
+      ],
+      "frequency": {
+        "evoked_dominant": 0,
+        "evoked_all": 8,
+        "expressed_dominant": 124,
+        "expressed_all": 451
+      },
+      "total_frequency": 583,
+      "chinese": "后悔的",
+      "vad": {
+        "valence": 3.1,
+        "arousal": 4.56,
+        "dominance": 4.09
+      },
+      "is_compound": false
+    },
+    {
+      "key": "vigilant",
+      "variants": [
+        "vigilant"
+      ],
+      "frequency": {
+        "evoked_dominant": 0,
+        "evoked_all": 68,
+        "expressed_dominant": 51,
+        "expressed_all": 453
+      },
+      "total_frequency": 572,
+      "chinese": "警惕的",
+      "vad": {
+        "valence": 5.95,
+        "arousal": 5.19,
+        "dominance": 6.67
+      },
+      "is_compound": false
+    },
+    {
+      "key": "empathy",
+      "variants": [
+        "empathy"
+      ],
+      "frequency": {
+        "evoked_dominant": 52,
+        "evoked_all": 419,
+        "expressed_dominant": 9,
+        "expressed_all": 48
+      },
+      "total_frequency": 528,
+      "chinese": "同理心",
+      "vad": {
+        "valence": 7.29,
+        "arousal": 3.62,
+        "dominance": 5.9
+      },
+      "is_compound": false
+    },
+    {
+      "key": "hostility",
+      "variants": [
+        "hostility"
+      ],
+      "frequency": {
+        "evoked_dominant": 0,
+        "evoked_all": 7,
+        "expressed_dominant": 95,
+        "expressed_all": 421
+      },
+      "total_frequency": 523,
+      "chinese": "敌意",
+      "vad": {
+        "valence": 2.95,
+        "arousal": 6.74,
+        "dominance": 4.7
+      },
+      "is_compound": false
+    },
+    {
+      "key": "cozy",
+      "variants": [
+        "coziness",
+        "cozy"
+      ],
+      "frequency": {
+        "evoked_dominant": 21,
+        "evoked_all": 499,
+        "expressed_dominant": 0,
+        "expressed_all": 0
+      },
+      "total_frequency": 520,
+      "chinese": "舒适的",
+      "vad": {
+        "valence": 7.28,
+        "arousal": 3.56,
+        "dominance": 6.69
+      },
+      "is_compound": false
+    },
+    {
+      "key": "uncertainty",
+      "variants": [
+        "uncertainty"
+      ],
+      "frequency": {
+        "evoked_dominant": 1,
+        "evoked_all": 11,
+        "expressed_dominant": 179,
+        "expressed_all": 320
+      },
+      "total_frequency": 511,
+      "chinese": "不确定",
+      "vad": {
+        "valence": 3.3,
+        "arousal": 5.27,
+        "dominance": 4.1
+      },
+      "is_compound": false
+    },
+    {
+      "key": "uncertain",
+      "variants": [
+        "uncertain"
+      ],
+      "frequency": {
+        "evoked_dominant": 0,
+        "evoked_all": 7,
+        "expressed_dominant": 32,
+        "expressed_all": 453
+      },
+      "total_frequency": 492,
+      "chinese": "不确定的",
+      "vad": {
+        "valence": 3.6,
+        "arousal": 4.45,
+        "dominance": 3.58
+      },
+      "is_compound": false
+    },
+    {
+      "key": "disorientation",
+      "variants": [
+        "disorientation"
+      ],
+      "frequency": {
+        "evoked_dominant": 29,
+        "evoked_all": 418,
+        "expressed_dominant": 3,
+        "expressed_all": 23
+      },
+      "total_frequency": 473,
+      "chinese": "迷失方向的",
+      "vad": {
+        "valence": 3.57,
+        "arousal": 5.1,
+        "dominance": 3.14
+      },
+      "is_compound": false
+    },
+    {
+      "key": "panic",
+      "variants": [
+        "panic",
+        "panicked"
+      ],
+      "frequency": {
+        "evoked_dominant": 9,
+        "evoked_all": 42,
+        "expressed_dominant": 97,
+        "expressed_all": 302
+      },
+      "total_frequency": 450,
+      "chinese": "恐慌",
+      "vad": {
+        "valence": 2.56,
+        "arousal": 6.4,
+        "dominance": 2.65
+      },
+      "is_compound": false
+    },
+    {
+      "key": "interested",
+      "variants": [
+        "interest",
+        "interested"
+      ],
+      "frequency": {
+        "evoked_dominant": 6,
+        "evoked_all": 136,
+        "expressed_dominant": 16,
+        "expressed_all": 291
+      },
+      "total_frequency": 449,
+      "chinese": "感兴趣的",
+      "vad": {
+        "valence": 6.83,
+        "arousal": 4.45,
+        "dominance": 6.83
+      },
+      "is_compound": false
+    },
+    {
+      "key": "pride",
+      "variants": [
+        "pride",
+        "proud"
+      ],
+      "frequency": {
+        "evoked_dominant": 27,
+        "evoked_all": 249,
+        "expressed_dominant": 31,
+        "expressed_all": 141
+      },
+      "total_frequency": 448,
+      "chinese": "自豪",
+      "vad": {
+        "valence": 6.5,
+        "arousal": 5.54,
+        "dominance": 5.83
+      },
+      "is_compound": false
+    },
+    {
+      "key": "indignation",
+      "variants": [
+        "indignation"
+      ],
+      "frequency": {
+        "evoked_dominant": 1,
+        "evoked_all": 1,
+        "expressed_dominant": 122,
+        "expressed_all": 323
+      },
+      "total_frequency": 447,
+      "chinese": "愤慨",
+      "vad": {
+        "valence": 4.33,
+        "arousal": 4.05,
+        "dominance": 5.0
+      },
+      "is_compound": false
+    },
+    {
+      "key": "exhaustion",
+      "variants": [
+        "exhausted",
+        "exhaustion"
+      ],
+      "frequency": {
+        "evoked_dominant": 3,
+        "evoked_all": 7,
+        "expressed_dominant": 64,
+        "expressed_all": 369
+      },
+      "total_frequency": 443,
+      "chinese": "筋疲力尽",
+      "vad": {
+        "valence": 3.21,
+        "arousal": 4.52,
+        "dominance": 4.29
+      },
+      "is_compound": false
+    },
+    {
+      "key": "uplifting",
+      "variants": [
+        "uplift",
+        "uplifted",
+        "uplifting",
+        "upliftment"
+      ],
+      "frequency": {
+        "evoked_dominant": 6,
+        "evoked_all": 436,
+        "expressed_dominant": 0,
+        "expressed_all": 1
+      },
+      "total_frequency": 443,
+      "chinese": "振奋的",
+      "vad": {
+        "valence": 6.95,
+        "arousal": 4.7,
+        "dominance": 6.75
+      },
+      "is_compound": false
+    },
+    {
+      "key": "enthusiastic",
+      "variants": [
+        "enthusiastic"
+      ],
+      "frequency": {
+        "evoked_dominant": 0,
+        "evoked_all": 10,
+        "expressed_dominant": 68,
+        "expressed_all": 351
+      },
+      "total_frequency": 429,
+      "chinese": "热情的",
+      "vad": {
+        "valence": 7.55,
+        "arousal": 5.9,
+        "dominance": 6.21
+      },
+      "is_compound": false
+    },
+    {
+      "key": "pleasant",
+      "variants": [
+        "pleasant",
+        "pleasantness"
+      ],
+      "frequency": {
+        "evoked_dominant": 0,
+        "evoked_all": 28,
+        "expressed_dominant": 12,
+        "expressed_all": 382
+      },
+      "total_frequency": 422,
+      "chinese": "愉快的",
+      "vad": {
+        "valence": 7.24,
+        "arousal": 2.91,
+        "dominance": 6.7
+      },
+      "is_compound": false
+    },
+    {
+      "key": "tranquility",
+      "variants": [
+        "tranquility"
+      ],
+      "frequency": {
+        "evoked_dominant": 89,
+        "evoked_all": 311,
+        "expressed_dominant": 0,
+        "expressed_all": 0
+      },
+      "total_frequency": 400,
+      "chinese": "宁静",
+      "vad": {
+        "valence": 7.86,
+        "arousal": 3.64,
+        "dominance": 7.61
+      },
+      "is_compound": false
+    },
+    {
+      "key": "remorse",
+      "variants": [
+        "remorse",
+        "remorseful"
+      ],
+      "frequency": {
+        "evoked_dominant": 0,
+        "evoked_all": 1,
+        "expressed_dominant": 141,
+        "expressed_all": 252
+      },
+      "total_frequency": 394,
+      "chinese": "懊悔",
+      "vad": {
+        "valence": 3.63,
+        "arousal": 4.29,
+        "dominance": 4.57
+      },
+      "is_compound": false
+    },
+    {
+      "key": "distressed",
+      "variants": [
+        "distressed"
+      ],
+      "frequency": {
+        "evoked_dominant": 0,
+        "evoked_all": 4,
+        "expressed_dominant": 15,
+        "expressed_all": 366
+      },
+      "total_frequency": 385,
+      "chinese": "痛苦的",
+      "vad": {
+        "valence": 3.38,
+        "arousal": 6.28,
+        "dominance": 4.16
+      },
+      "is_compound": false
+    },
+    {
+      "key": "bewildered",
+      "variants": [
+        "bewildered",
+        "bewilderment"
+      ],
+      "frequency": {
+        "evoked_dominant": 3,
+        "evoked_all": 19,
+        "expressed_dominant": 90,
+        "expressed_all": 272
+      },
+      "total_frequency": 384,
+      "chinese": "困惑的",
+      "vad": {
+        "valence": 4.32,
+        "arousal": 4.57,
+        "dominance": 4.42
+      },
+      "is_compound": false
+    },
+    {
+      "key": "annoyance",
+      "variants": [
+        "annoyance"
+      ],
+      "frequency": {
+        "evoked_dominant": 11,
+        "evoked_all": 44,
+        "expressed_dominant": 68,
+        "expressed_all": 253
+      },
+      "total_frequency": 376,
+      "chinese": "恼怒",
+      "vad": {
+        "valence": 2.95,
+        "arousal": 4.1,
+        "dominance": 3.45
+      },
+      "is_compound": false
+    },
+    {
+      "key": "astonished",
+      "variants": [
+        "astonished",
+        "astonishment"
+      ],
+      "frequency": {
+        "evoked_dominant": 1,
+        "evoked_all": 8,
+        "expressed_dominant": 103,
+        "expressed_all": 254
+      },
+      "total_frequency": 366,
+      "chinese": "惊讶的",
+      "vad": {
+        "valence": 6.42,
+        "arousal": 5.73,
+        "dominance": 4.87
+      },
+      "is_compound": false
+    },
+    {
+      "key": "agitation",
+      "variants": [
+        "agitation"
+      ],
+      "frequency": {
+        "evoked_dominant": 1,
+        "evoked_all": 43,
+        "expressed_dominant": 18,
+        "expressed_all": 283
+      },
+      "total_frequency": 345,
+      "chinese": "激动",
+      "vad": {
+        "valence": 2.84,
+        "arousal": 4.75,
+        "dominance": 3.29
+      },
+      "is_compound": false
+    },
+    {
+      "key": "impatience",
+      "variants": [
+        "impatience",
+        "impatient"
+      ],
+      "frequency": {
+        "evoked_dominant": 0,
+        "evoked_all": 20,
+        "expressed_dominant": 38,
+        "expressed_all": 272
+      },
+      "total_frequency": 330,
+      "chinese": "不耐烦",
+      "vad": {
+        "valence": 3.63,
+        "arousal": 4.22,
+        "dominance": 4.29
+      },
+      "is_compound": false
+    },
+    {
+      "key": "desperation",
+      "variants": [
+        "desperation"
+      ],
+      "frequency": {
+        "evoked_dominant": 2,
+        "evoked_all": 6,
+        "expressed_dominant": 76,
+        "expressed_all": 239
+      },
+      "total_frequency": 323,
+      "chinese": "绝望",
+      "vad": {
+        "valence": 2.55,
+        "arousal": 6.3,
+        "dominance": 4.0
+      },
+      "is_compound": false
+    },
+    {
+      "key": "trust",
+      "variants": [
+        "trust",
+        "trustful",
+        "trusting"
+      ],
+      "frequency": {
+        "evoked_dominant": 25,
+        "evoked_all": 260,
+        "expressed_dominant": 1,
+        "expressed_all": 17
+      },
+      "total_frequency": 303,
+      "chinese": "信任的",
+      "vad": {
+        "valence": 7.24,
+        "arousal": 4.3,
+        "dominance": 6.95
+      },
+      "is_compound": false
+    },
+    {
+      "key": "pleased",
+      "variants": [
+        "plea",
+        "pleased"
+      ],
+      "frequency": {
+        "evoked_dominant": 0,
+        "evoked_all": 12,
+        "expressed_dominant": 8,
+        "expressed_all": 277
+      },
+      "total_frequency": 297,
+      "chinese": "满意的",
+      "vad": {
+        "valence": 7.82,
+        "arousal": 4.25,
+        "dominance": 6.84
+      },
+      "is_compound": false
+    },
+    {
+      "key": "energetic",
+      "variants": [
+        "energetic"
+      ],
+      "frequency": {
+        "evoked_dominant": 1,
+        "evoked_all": 258,
+        "expressed_dominant": 0,
+        "expressed_all": 21
+      },
+      "total_frequency": 280,
+      "chinese": "精力充沛的",
+      "vad": {
+        "valence": 7.57,
+        "arousal": 6.1,
+        "dominance": 5.81
+      },
+      "is_compound": false
+    },
+    {
+      "key": "overwhelmed",
+      "variants": [
+        "overwhelm",
+        "overwhelmed"
+      ],
+      "frequency": {
+        "evoked_dominant": 0,
+        "evoked_all": 28,
+        "expressed_dominant": 8,
+        "expressed_all": 238
+      },
+      "total_frequency": 274,
+      "chinese": "不知所措的",
+      "vad": {
+        "valence": 2.8,
+        "arousal": 4.9,
+        "dominance": 2.7
+      },
+      "is_compound": false
+    },
+    {
+      "key": "disgusted",
+      "variants": [
+        "disgust",
+        "disgusted"
+      ],
+      "frequency": {
+        "evoked_dominant": 33,
+        "evoked_all": 104,
+        "expressed_dominant": 51,
+        "expressed_all": 81
+      },
+      "total_frequency": 269,
+      "chinese": "厌恶的",
+      "vad": {
+        "valence": 2.68,
+        "arousal": 4.89,
+        "dominance": 4.24
+      },
+      "is_compound": false
+    },
+    {
+      "key": "hopeless",
+      "variants": [
+        "hope",
+        "hopeful",
+        "hopefulness",
+        "hopeless",
+        "hopelessness"
+      ],
+      "frequency": {
+        "evoked_dominant": 15,
+        "evoked_all": 131,
+        "expressed_dominant": 14,
+        "expressed_all": 107
+      },
+      "total_frequency": 267,
+      "chinese": "绝望的",
+      "vad": {
+        "valence": 2.2,
+        "arousal": 4.52,
+        "dominance": 2.84
+      },
+      "is_compound": false
+    },
+    {
+      "key": "embarrassed",
+      "variants": [
+        "embarrassed",
+        "embarrassment"
+      ],
+      "frequency": {
+        "evoked_dominant": 2,
+        "evoked_all": 33,
+        "expressed_dominant": 64,
+        "expressed_all": 166
+      },
+      "total_frequency": 265,
+      "chinese": "尴尬的",
+      "vad": {
+        "valence": 3.51,
+        "arousal": 5.38,
+        "dominance": 3.67
+      },
+      "is_compound": false
+    },
+    {
+      "key": "contempt",
+      "variants": [
+        "contempt"
+      ],
+      "frequency": {
+        "evoked_dominant": 0,
+        "evoked_all": 0,
+        "expressed_dominant": 57,
+        "expressed_all": 177
+      },
+      "total_frequency": 234,
+      "chinese": "轻蔑",
+      "vad": {
+        "valence": 3.22,
+        "arousal": 4.61,
+        "dominance": 4.45
+      },
+      "is_compound": false
+    },
+    {
+      "key": "worried",
+      "variants": [
+        "worried",
+        "worry"
+      ],
+      "frequency": {
+        "evoked_dominant": 1,
+        "evoked_all": 14,
+        "expressed_dominant": 31,
+        "expressed_all": 175
+      },
+      "total_frequency": 221,
+      "chinese": "担心的",
+      "vad": {
+        "valence": 3.27,
+        "arousal": 5.81,
+        "dominance": 4.18
+      },
+      "is_compound": false
+    },
+    {
+      "key": "terrified",
+      "variants": [
+        "terrified",
+        "terror"
+      ],
+      "frequency": {
+        "evoked_dominant": 4,
+        "evoked_all": 5,
+        "expressed_dominant": 77,
+        "expressed_all": 128
+      },
+      "total_frequency": 214,
+      "chinese": "极度恐惧的",
+      "vad": {
+        "valence": 2.51,
+        "arousal": 6.1,
+        "dominance": 3.29
+      },
+      "is_compound": false
+    },
+    {
+      "key": "enthusiasm",
+      "variants": [
+        "enthusiasm"
+      ],
+      "frequency": {
+        "evoked_dominant": 4,
+        "evoked_all": 47,
+        "expressed_dominant": 52,
+        "expressed_all": 106
+      },
+      "total_frequency": 209,
+      "chinese": "热情的",
+      "vad": {
+        "valence": 7.14,
+        "arousal": 4.18,
+        "dominance": 6.69
+      },
+      "is_compound": false
+    },
+    {
+      "key": "hurt",
+      "variants": [
+        "hurt"
+      ],
+      "frequency": {
+        "evoked_dominant": 0,
+        "evoked_all": 4,
+        "expressed_dominant": 33,
+        "expressed_all": 170
+      },
+      "total_frequency": 207,
+      "chinese": "受伤的",
+      "vad": {
+        "valence": 2.45,
+        "arousal": 4.72,
+        "dominance": 3.73
+      },
+      "is_compound": false
+    },
+    {
+      "key": "claustrophobic",
+      "variants": [
+        "claustrophobic"
+      ],
+      "frequency": {
+        "evoked_dominant": 0,
+        "evoked_all": 206,
+        "expressed_dominant": 0,
+        "expressed_all": 0
+      },
+      "total_frequency": 206,
+      "chinese": "幽闭恐惧的",
+      "vad": {
+        "valence": 2.95,
+        "arousal": 6.19,
+        "dominance": 3.15
+      },
+      "is_compound": false
+    },
+    {
+      "key": "eerie",
+      "variants": [
+        "eerie"
+      ],
+      "frequency": {
+        "evoked_dominant": 3,
+        "evoked_all": 198,
+        "expressed_dominant": 0,
+        "expressed_all": 0
+      },
+      "total_frequency": 201,
+      "chinese": "诡异的",
+      "vad": {
+        "valence": 3.4,
+        "arousal": 5.57,
+        "dominance": 3.91
+      },
+      "is_compound": false
+    },
+    {
+      "key": "outrage",
+      "variants": [
+        "outrage"
+      ],
+      "frequency": {
+        "evoked_dominant": 1,
+        "evoked_all": 2,
+        "expressed_dominant": 50,
+        "expressed_all": 141
+      },
+      "total_frequency": 194,
+      "chinese": "愤怒",
+      "vad": {
+        "valence": 2.97,
+        "arousal": 6.52,
+        "dominance": 4.8
+      },
+      "is_compound": false
+    },
+    {
+      "key": "triumph",
+      "variants": [
+        "triumph"
+      ],
+      "frequency": {
+        "evoked_dominant": 13,
+        "evoked_all": 123,
+        "expressed_dominant": 13,
+        "expressed_all": 43
+      },
+      "total_frequency": 192,
+      "chinese": "胜利的",
+      "vad": {
+        "valence": 7.34,
+        "arousal": 5.6,
+        "dominance": 7.5
+      },
+      "is_compound": false
+    },
+    {
+      "key": "bittersweet",
+      "variants": [
+        "bittersweet"
+      ],
+      "frequency": {
+        "evoked_dominant": 26,
+        "evoked_all": 85,
+        "expressed_dominant": 6,
+        "expressed_all": 41
+      },
+      "total_frequency": 158,
+      "chinese": "苦乐参半的",
+      "vad": {
+        "valence": 5.09,
+        "arousal": 4.21,
+        "dominance": 4.52
+      },
+      "is_compound": false
+    },
+    {
+      "key": "isolation",
+      "variants": [
+        "isolation"
+      ],
+      "frequency": {
+        "evoked_dominant": 2,
+        "evoked_all": 152,
+        "expressed_dominant": 0,
+        "expressed_all": 2
+      },
+      "total_frequency": 156,
+      "chinese": "孤独",
+      "vad": {
+        "valence": 3.77,
+        "arousal": 3.0,
+        "dominance": 4.52
+      },
+      "is_compound": false
+    },
+    {
+      "key": "despair",
+      "variants": [
+        "despair"
+      ],
+      "frequency": {
+        "evoked_dominant": 1,
+        "evoked_all": 14,
+        "expressed_dominant": 27,
+        "expressed_all": 113
+      },
+      "total_frequency": 155,
+      "chinese": "绝望",
+      "vad": {
+        "valence": 3.61,
+        "arousal": 4.64,
+        "dominance": 4.05
+      },
+      "is_compound": false
+    },
+    {
+      "key": "lively",
+      "variants": [
+        "liveliness",
+        "lively"
+      ],
+      "frequency": {
+        "evoked_dominant": 3,
+        "evoked_all": 143,
+        "expressed_dominant": 0,
+        "expressed_all": 9
+      },
+      "total_frequency": 155,
+      "chinese": "活泼的",
+      "vad": {
+        "valence": 7.12,
+        "arousal": 6.1,
+        "dominance": 6.86
+      },
+      "is_compound": false
+    },
+    {
+      "key": "happy",
+      "variants": [
+        "happiness",
+        "happy"
+      ],
+      "frequency": {
+        "evoked_dominant": 4,
+        "evoked_all": 21,
+        "expressed_dominant": 32,
+        "expressed_all": 96
+      },
+      "total_frequency": 153,
+      "chinese": "快乐的",
+      "vad": {
+        "valence": 8.47,
+        "arousal": 6.05,
+        "dominance": 7.21
+      },
+      "is_compound": false
+    },
+    {
+      "key": "puzzled",
+      "variants": [
+        "puzzled",
+        "puzzlement"
+      ],
+      "frequency": {
+        "evoked_dominant": 0,
+        "evoked_all": 2,
+        "expressed_dominant": 24,
+        "expressed_all": 122
+      },
+      "total_frequency": 148,
+      "chinese": "困惑的",
+      "vad": {
+        "valence": 4.6,
+        "arousal": 4.43,
+        "dominance": 4.81
+      },
+      "is_compound": false
+    },
+    {
+      "key": "annoyed",
+      "variants": [
+        "annoyed"
+      ],
+      "frequency": {
+        "evoked_dominant": 0,
+        "evoked_all": 8,
+        "expressed_dominant": 9,
+        "expressed_all": 113
+      },
+      "total_frequency": 130,
+      "chinese": "恼怒的",
+      "vad": {
+        "valence": 2.8,
+        "arousal": 5.29,
+        "dominance": 4.08
+      },
+      "is_compound": false
+    },
+    {
+      "key": "foreboding",
+      "variants": [
+        "foreboding"
+      ],
+      "frequency": {
+        "evoked_dominant": 6,
+        "evoked_all": 108,
+        "expressed_dominant": 3,
+        "expressed_all": 8
+      },
+      "total_frequency": 125,
+      "chinese": "TODO: foreboding",
+      "vad": {
+        "valence": 3.53,
+        "arousal": 5.3,
+        "dominance": 3.48
+      },
+      "is_compound": false
+    },
+    {
+      "key": "desperate",
+      "variants": [
+        "desperate"
+      ],
+      "frequency": {
+        "evoked_dominant": 0,
+        "evoked_all": 1,
+        "expressed_dominant": 20,
+        "expressed_all": 103
+      },
+      "total_frequency": 124,
+      "chinese": "绝望的",
+      "vad": {
+        "valence": 3.19,
+        "arousal": 5.0,
+        "dominance": 3.21
+      },
+      "is_compound": false
+    },
+    {
+      "key": "stress",
+      "variants": [
+        "stress",
+        "stressed"
+      ],
+      "frequency": {
+        "evoked_dominant": 0,
+        "evoked_all": 18,
+        "expressed_dominant": 14,
+        "expressed_all": 78
+      },
+      "total_frequency": 110,
+      "chinese": "压力",
+      "vad": {
+        "valence": 1.79,
+        "arousal": 4.72,
+        "dominance": 3.85
+      },
+      "is_compound": false
+    },
+    {
+      "key": "euphoria",
+      "variants": [
+        "euphoria"
+      ],
+      "frequency": {
+        "evoked_dominant": 31,
+        "evoked_all": 75,
+        "expressed_dominant": 0,
+        "expressed_all": 0
+      },
+      "total_frequency": 106,
+      "chinese": "欣快",
+      "vad": {
+        "valence": 7.26,
+        "arousal": 5.68,
+        "dominance": 6.73
+      },
+      "is_compound": false
+    },
+    {
+      "key": "pleasure",
+      "variants": [
+        "pleasure"
+      ],
+      "frequency": {
+        "evoked_dominant": 2,
+        "evoked_all": 65,
+        "expressed_dominant": 7,
+        "expressed_all": 30
+      },
+      "total_frequency": 104,
+      "chinese": "愉悦",
+      "vad": {
+        "valence": 7.8,
+        "arousal": 6.8,
+        "dominance": 7.18
+      },
+      "is_compound": false
+    },
+    {
+      "key": "disoriented",
+      "variants": [
+        "disoriented"
+      ],
+      "frequency": {
+        "evoked_dominant": 1,
+        "evoked_all": 73,
+        "expressed_dominant": 2,
+        "expressed_all": 25
+      },
+      "total_frequency": 101,
+      "chinese": "迷失方向的",
+      "vad": {
+        "valence": 3.26,
+        "arousal": 4.81,
+        "dominance": 4.0
+      },
+      "is_compound": false
+    },
+    {
+      "key": "motivation",
+      "variants": [
+        "motivated",
+        "motivation"
+      ],
+      "frequency": {
+        "evoked_dominant": 13,
+        "evoked_all": 72,
+        "expressed_dominant": 1,
+        "expressed_all": 11
+      },
+      "total_frequency": 97,
+      "chinese": "动力",
+      "vad": {
+        "valence": 6.24,
+        "arousal": 4.73,
+        "dominance": 6.35
+      },
+      "is_compound": false
+    },
+    {
+      "key": "wondrous",
+      "variants": [
+        "wondrous"
+      ],
+      "frequency": {
+        "evoked_dominant": 0,
+        "evoked_all": 97,
+        "expressed_dominant": 0,
+        "expressed_all": 0
+      },
+      "total_frequency": 97,
+      "chinese": "TODO: wondrous",
+      "vad": {
+        "valence": 6.73,
+        "arousal": 4.52,
+        "dominance": 6.16
+      },
+      "is_compound": false
+    },
+    {
+      "key": "nervous",
+      "variants": [
+        "nervous"
+      ],
+      "frequency": {
+        "evoked_dominant": 0,
+        "evoked_all": 1,
+        "expressed_dominant": 25,
+        "expressed_all": 69
+      },
+      "total_frequency": 95,
+      "chinese": "紧张的",
+      "vad": {
+        "valence": 3.56,
+        "arousal": 5.51,
+        "dominance": 4.02
+      },
+      "is_compound": false
+    },
+    {
+      "key": "indifference",
+      "variants": [
+        "indifference",
+        "indifferent"
+      ],
+      "frequency": {
+        "evoked_dominant": 1,
+        "evoked_all": 2,
+        "expressed_dominant": 27,
+        "expressed_all": 59
+      },
+      "total_frequency": 89,
+      "chinese": "冷漠",
+      "vad": {
+        "valence": 4.35,
+        "arousal": 3.61,
+        "dominance": 5.64
+      },
+      "is_compound": false
+    },
+    {
+      "key": "indulgence",
+      "variants": [
+        "indulgence",
+        "indulgent"
+      ],
+      "frequency": {
+        "evoked_dominant": 6,
+        "evoked_all": 79,
+        "expressed_dominant": 1,
+        "expressed_all": 3
+      },
+      "total_frequency": 89,
+      "chinese": "TODO: indulgence",
+      "vad": {
+        "valence": 5.74,
+        "arousal": 5.29,
+        "dominance": 4.91
+      },
+      "is_compound": false
+    },
+    {
+      "key": "lonely",
+      "variants": [
+        "loneliness",
+        "lonely"
+      ],
+      "frequency": {
+        "evoked_dominant": 4,
+        "evoked_all": 62,
+        "expressed_dominant": 4,
+        "expressed_all": 15
+      },
+      "total_frequency": 85,
+      "chinese": "孤独的",
+      "vad": {
+        "valence": 2.67,
+        "arousal": 4.37,
+        "dominance": 3.33
+      },
+      "is_compound": false
+    },
+    {
+      "key": "irony",
+      "variants": [
+        "irony"
+      ],
+      "frequency": {
+        "evoked_dominant": 1,
+        "evoked_all": 51,
+        "expressed_dominant": 4,
+        "expressed_all": 28
+      },
+      "total_frequency": 84,
+      "chinese": "TODO: irony",
+      "vad": {
+        "valence": 5.19,
+        "arousal": 4.09,
+        "dominance": 5.28
+      },
+      "is_compound": false
+    },
+    {
+      "key": "ominous",
+      "variants": [
+        "ominous",
+        "ominousness"
+      ],
+      "frequency": {
+        "evoked_dominant": 1,
+        "evoked_all": 70,
+        "expressed_dominant": 0,
+        "expressed_all": 7
+      },
+      "total_frequency": 78,
+      "chinese": "TODO: ominous",
+      "vad": {
+        "valence": 3.95,
+        "arousal": 5.57,
+        "dominance": 4.48
+      },
+      "is_compound": false
+    },
+    {
+      "key": "respect",
+      "variants": [
+        "respect"
+      ],
+      "frequency": {
+        "evoked_dominant": 2,
+        "evoked_all": 55,
+        "expressed_dominant": 7,
+        "expressed_all": 12
+      },
+      "total_frequency": 76,
+      "chinese": "TODO: respect",
+      "vad": {
+        "valence": 6.79,
+        "arousal": 4.79,
+        "dominance": 7.26
+      },
+      "is_compound": false
+    },
+    {
+      "key": "indignant",
+      "variants": [
+        "indignant"
+      ],
+      "frequency": {
+        "evoked_dominant": 0,
+        "evoked_all": 0,
+        "expressed_dominant": 12,
+        "expressed_all": 60
+      },
+      "total_frequency": 72,
+      "chinese": "愤慨的",
+      "vad": {
+        "valence": 3.32,
+        "arousal": 4.5,
+        "dominance": 5.61
+      },
+      "is_compound": false
+    },
+    {
+      "key": "triumphant",
+      "variants": [
+        "triumphant"
+      ],
+      "frequency": {
+        "evoked_dominant": 0,
+        "evoked_all": 24,
+        "expressed_dominant": 4,
+        "expressed_all": 44
+      },
+      "total_frequency": 72,
+      "chinese": "胜利的",
+      "vad": {
+        "valence": 7.45,
+        "arousal": 5.05,
+        "dominance": 6.05
+      },
+      "is_compound": false
+    },
+    {
+      "key": "upbeat",
+      "variants": [
+        "upbeat"
+      ],
+      "frequency": {
+        "evoked_dominant": 1,
+        "evoked_all": 31,
+        "expressed_dominant": 0,
+        "expressed_all": 39
+      },
+      "total_frequency": 71,
+      "chinese": "TODO: upbeat",
+      "vad": {
+        "valence": 7.14,
+        "arousal": 4.92,
+        "dominance": 7.5
+      },
+      "is_compound": false
+    },
+    {
+      "key": "fond",
+      "variants": [
+        "fond",
+        "fondness"
+      ],
+      "frequency": {
+        "evoked_dominant": 1,
+        "evoked_all": 8,
+        "expressed_dominant": 8,
+        "expressed_all": 50
+      },
+      "total_frequency": 67,
+      "chinese": "TODO: fond",
+      "vad": {
+        "valence": 6.79,
+        "arousal": 3.26,
+        "dominance": 6.42
+      },
+      "is_compound": false
+    },
+    {
+      "key": "disdain",
+      "variants": [
+        "disdain"
+      ],
+      "frequency": {
+        "evoked_dominant": 0,
+        "evoked_all": 0,
+        "expressed_dominant": 15,
+        "expressed_all": 50
+      },
+      "total_frequency": 65,
+      "chinese": "TODO: disdain",
+      "vad": {
+        "valence": 3.71,
+        "arousal": 3.21,
+        "dominance": 4.21
+      },
+      "is_compound": false
+    },
+    {
+      "key": "guilt",
+      "variants": [
+        "guilt"
+      ],
+      "frequency": {
+        "evoked_dominant": 0,
+        "evoked_all": 3,
+        "expressed_dominant": 15,
+        "expressed_all": 47
+      },
+      "total_frequency": 65,
+      "chinese": "内疚",
+      "vad": {
+        "valence": 2.29,
+        "arousal": 4.48,
+        "dominance": 4.35
+      },
+      "is_compound": false
+    },
+    {
+      "key": "resentment",
+      "variants": [
+        "resentment"
+      ],
+      "frequency": {
+        "evoked_dominant": 0,
+        "evoked_all": 0,
+        "expressed_dominant": 9,
+        "expressed_all": 51
+      },
+      "total_frequency": 60,
+      "chinese": "怨恨",
+      "vad": {
+        "valence": 3.0,
+        "arousal": 5.19,
+        "dominance": 4.05
+      },
+      "is_compound": false
+    },
+    {
+      "key": "uncomfortable",
+      "variants": [
+        "uncomfortable"
+      ],
+      "frequency": {
+        "evoked_dominant": 0,
+        "evoked_all": 0,
+        "expressed_dominant": 0,
+        "expressed_all": 57
+      },
+      "total_frequency": 57,
+      "chinese": "不舒服的",
+      "vad": {
+        "valence": 2.7,
+        "arousal": 5.5,
+        "dominance": 3.68
+      },
+      "is_compound": false
+    },
+    {
+      "key": "inspired",
+      "variants": [
+        "inspired"
+      ],
+      "frequency": {
+        "evoked_dominant": 1,
+        "evoked_all": 54,
+        "expressed_dominant": 0,
+        "expressed_all": 1
+      },
+      "total_frequency": 56,
+      "chinese": "受启发的",
+      "vad": {
+        "valence": 6.89,
+        "arousal": 5.56,
+        "dominance": 7.3
+      },
+      "is_compound": false
+    },
+    {
+      "key": "compassionate",
+      "variants": [
+        "compassion",
+        "compassionate"
+      ],
+      "frequency": {
+        "evoked_dominant": 1,
+        "evoked_all": 25,
+        "expressed_dominant": 3,
+        "expressed_all": 25
+      },
+      "total_frequency": 54,
+      "chinese": "富有同情心的",
+      "vad": {
+        "valence": 7.95,
+        "arousal": 4.73,
+        "dominance": 6.86
+      },
+      "is_compound": false
+    },
+    {
+      "key": "inspiration",
+      "variants": [
+        "inspiration"
+      ],
+      "frequency": {
+        "evoked_dominant": 7,
+        "evoked_all": 43,
+        "expressed_dominant": 0,
+        "expressed_all": 0
+      },
+      "total_frequency": 50,
+      "chinese": "TODO: inspiration",
+      "vad": {
+        "valence": 6.53,
+        "arousal": 4.77,
+        "dominance": 6.0
+      },
+      "is_compound": false
+    },
+    {
+      "key": "horror",
+      "variants": [
+        "horrified",
+        "horror"
+      ],
+      "frequency": {
+        "evoked_dominant": 4,
+        "evoked_all": 20,
+        "expressed_dominant": 2,
+        "expressed_all": 22
+      },
+      "total_frequency": 48,
+      "chinese": "恐惧",
+      "vad": {
+        "valence": 3.38,
+        "arousal": 6.13,
+        "dominance": 3.49
+      },
+      "is_compound": false
+    },
+    {
+      "key": "aversion",
+      "variants": [
+        "aversion",
+        "aversive",
+        "aversiveness"
+      ],
+      "frequency": {
+        "evoked_dominant": 0,
+        "evoked_all": 3,
+        "expressed_dominant": 5,
+        "expressed_all": 39
+      },
+      "total_frequency": 47,
+      "chinese": "TODO: aversion",
+      "vad": {
+        "valence": 4.0,
+        "arousal": 5.14,
+        "dominance": 4.81
+      },
+      "is_compound": false
+    },
+    {
+      "key": "love",
+      "variants": [
+        "love",
+        "loving"
+      ],
+      "frequency": {
+        "evoked_dominant": 0,
+        "evoked_all": 4,
+        "expressed_dominant": 16,
+        "expressed_all": 27
+      },
+      "total_frequency": 47,
+      "chinese": "TODO: love",
+      "vad": {
+        "valence": 8.0,
+        "arousal": 5.36,
+        "dominance": 5.92
+      },
+      "is_compound": false
+    },
+    {
+      "key": "rage",
+      "variants": [
+        "rage"
+      ],
+      "frequency": {
+        "evoked_dominant": 0,
+        "evoked_all": 0,
+        "expressed_dominant": 17,
+        "expressed_all": 30
+      },
+      "total_frequency": 47,
+      "chinese": "狂怒",
+      "vad": {
+        "valence": 2.5,
+        "arousal": 6.62,
+        "dominance": 4.17
+      },
+      "is_compound": false
+    },
+    {
+      "key": "agony",
+      "variants": [
+        "agony"
+      ],
+      "frequency": {
+        "evoked_dominant": 0,
+        "evoked_all": 0,
+        "expressed_dominant": 16,
+        "expressed_all": 24
+      },
+      "total_frequency": 40,
+      "chinese": "TODO: agony",
+      "vad": {
+        "valence": 2.46,
+        "arousal": 5.78,
+        "dominance": 4.0
+      },
+      "is_compound": false
+    },
+    {
+      "key": "helpless",
+      "variants": [
+        "helpless"
+      ],
+      "frequency": {
+        "evoked_dominant": 0,
+        "evoked_all": 2,
+        "expressed_dominant": 4,
+        "expressed_all": 34
+      },
+      "total_frequency": 40,
+      "chinese": "无助的",
+      "vad": {
+        "valence": 2.24,
+        "arousal": 4.91,
+        "dominance": 3.0
+      },
+      "is_compound": false
+    },
+    {
+      "key": "shame",
+      "variants": [
+        "shame"
+      ],
+      "frequency": {
+        "evoked_dominant": 0,
+        "evoked_all": 1,
+        "expressed_dominant": 7,
+        "expressed_all": 32
+      },
+      "total_frequency": 40,
+      "chinese": "羞耻",
+      "vad": {
+        "valence": 2.62,
+        "arousal": 5.4,
+        "dominance": 5.21
+      },
+      "is_compound": false
+    },
+    {
+      "key": "carefree",
+      "variants": [
+        "carefree"
+      ],
+      "frequency": {
+        "evoked_dominant": 1,
+        "evoked_all": 33,
+        "expressed_dominant": 0,
+        "expressed_all": 0
+      },
+      "total_frequency": 34,
+      "chinese": "TODO: carefree",
+      "vad": {
+        "valence": 7.32,
+        "arousal": 4.15,
+        "dominance": 6.45
+      },
+      "is_compound": false
+    },
+    {
+      "key": "restless",
+      "variants": [
+        "restless"
+      ],
+      "frequency": {
+        "evoked_dominant": 1,
+        "evoked_all": 22,
+        "expressed_dominant": 3,
+        "expressed_all": 8
+      },
+      "total_frequency": 34,
+      "chinese": "焦躁不安的",
+      "vad": {
+        "valence": 3.63,
+        "arousal": 4.05,
+        "dominance": 4.35
+      },
+      "is_compound": false
+    },
+    {
+      "key": "sympathy",
+      "variants": [
+        "sympathy"
+      ],
+      "frequency": {
+        "evoked_dominant": 1,
+        "evoked_all": 17,
+        "expressed_dominant": 3,
+        "expressed_all": 12
+      },
+      "total_frequency": 33,
+      "chinese": "同情",
+      "vad": {
+        "valence": 6.57,
+        "arousal": 3.08,
+        "dominance": 5.9
+      },
+      "is_compound": false
+    },
+    {
+      "key": "poignant",
+      "variants": [
+        "poignant"
+      ],
+      "frequency": {
+        "evoked_dominant": 3,
+        "evoked_all": 28,
+        "expressed_dominant": 0,
+        "expressed_all": 0
+      },
+      "total_frequency": 31,
+      "chinese": "TODO: poignant",
+      "vad": {
+        "valence": 5.1,
+        "arousal": 4.09,
+        "dominance": 6.44
+      },
+      "is_compound": false
+    },
+    {
+      "key": "rejection",
+      "variants": [
+        "rejection"
+      ],
+      "frequency": {
+        "evoked_dominant": 0,
+        "evoked_all": 2,
+        "expressed_dominant": 7,
+        "expressed_all": 21
+      },
+      "total_frequency": 30,
+      "chinese": "拒绝",
+      "vad": {
+        "valence": 2.6,
+        "arousal": 5.05,
+        "dominance": 3.91
+      },
+      "is_compound": false
+    },
+    {
+      "key": "passionate",
+      "variants": [
+        "passionate"
+      ],
+      "frequency": {
+        "evoked_dominant": 0,
+        "evoked_all": 14,
+        "expressed_dominant": 2,
+        "expressed_all": 12
+      },
+      "total_frequency": 28,
+      "chinese": "充满激情的",
+      "vad": {
+        "valence": 7.17,
+        "arousal": 6.33,
+        "dominance": 6.62
+      },
+      "is_compound": false
+    },
+    {
+      "key": "dissatisfied",
+      "variants": [
+        "dissatisfied"
+      ],
+      "frequency": {
+        "evoked_dominant": 0,
+        "evoked_all": 1,
+        "expressed_dominant": 2,
+        "expressed_all": 23
+      },
+      "total_frequency": 26,
+      "chinese": "不满意的",
+      "vad": {
+        "valence": 3.25,
+        "arousal": 4.82,
+        "dominance": 4.74
+      },
+      "is_compound": false
+    },
+    {
+      "key": "furious",
+      "variants": [
+        "furious",
+        "fury"
+      ],
+      "frequency": {
+        "evoked_dominant": 0,
+        "evoked_all": 0,
+        "expressed_dominant": 5,
+        "expressed_all": 21
+      },
+      "total_frequency": 26,
+      "chinese": "狂怒的",
+      "vad": {
+        "valence": 2.57,
+        "arousal": 6.09,
+        "dominance": 3.89
+      },
+      "is_compound": false
+    },
+    {
+      "key": "nervousness",
+      "variants": [
+        "nervousness"
+      ],
+      "frequency": {
+        "evoked_dominant": 0,
+        "evoked_all": 6,
+        "expressed_dominant": 2,
+        "expressed_all": 18
+      },
+      "total_frequency": 26,
+      "chinese": "紧张",
+      "vad": {
+        "valence": 3.1,
+        "arousal": 4.45,
+        "dominance": 3.93
+      },
+      "is_compound": false
+    },
+    {
+      "key": "amazed",
+      "variants": [
+        "amazed",
+        "amazement"
+      ],
+      "frequency": {
+        "evoked_dominant": 0,
+        "evoked_all": 5,
+        "expressed_dominant": 2,
+        "expressed_all": 18
+      },
+      "total_frequency": 25,
+      "chinese": "惊奇的",
+      "vad": {
+        "valence": 7.55,
+        "arousal": 5.95,
+        "dominance": 6.11
+      },
+      "is_compound": false
+    },
+    {
+      "key": "dreamy",
+      "variants": [
+        "dreaminess",
+        "dreamy"
+      ],
+      "frequency": {
+        "evoked_dominant": 0,
+        "evoked_all": 25,
+        "expressed_dominant": 0,
+        "expressed_all": 0
+      },
+      "total_frequency": 25,
+      "chinese": "TODO: dreamy",
+      "vad": {
+        "valence": 7.52,
+        "arousal": 4.9,
+        "dominance": 6.28
+      },
+      "is_compound": false
+    },
+    {
+      "key": "claustrophobia",
+      "variants": [
+        "claustrophobia"
+      ],
+      "frequency": {
+        "evoked_dominant": 0,
+        "evoked_all": 24,
+        "expressed_dominant": 0,
+        "expressed_all": 0
+      },
+      "total_frequency": 24,
+      "chinese": "TODO: claustrophobia",
+      "vad": {
+        "valence": 2.9,
+        "arousal": 5.33,
+        "dominance": 3.71
+      },
+      "is_compound": false
+    },
+    {
+      "key": "enchanted",
+      "variants": [
+        "enchanted",
+        "enchantment"
+      ],
+      "frequency": {
+        "evoked_dominant": 1,
+        "evoked_all": 23,
+        "expressed_dominant": 0,
+        "expressed_all": 0
+      },
+      "total_frequency": 24,
+      "chinese": "着迷的",
+      "vad": {
+        "valence": 7.16,
+        "arousal": 5.27,
+        "dominance": 6.0
+      },
+      "is_compound": false
+    },
+    {
+      "key": "mourning",
+      "variants": [
+        "mourning"
+      ],
+      "frequency": {
+        "evoked_dominant": 2,
+        "evoked_all": 9,
+        "expressed_dominant": 1,
+        "expressed_all": 11
+      },
+      "total_frequency": 23,
+      "chinese": "TODO: mourning",
+      "vad": {
+        "valence": 1.71,
+        "arousal": 3.9,
+        "dominance": 3.64
+      },
+      "is_compound": false
+    },
+    {
+      "key": "boredom",
+      "variants": [
+        "boredom"
+      ],
+      "frequency": {
+        "evoked_dominant": 1,
+        "evoked_all": 6,
+        "expressed_dominant": 7,
+        "expressed_all": 8
+      },
+      "total_frequency": 22,
+      "chinese": "无聊",
+      "vad": {
+        "valence": 2.77,
+        "arousal": 2.58,
+        "dominance": 5.04
+      },
+      "is_compound": false
+    },
+    {
+      "key": "endearing",
+      "variants": [
+        "endearing",
+        "endearment"
+      ],
+      "frequency": {
+        "evoked_dominant": 1,
+        "evoked_all": 21,
+        "expressed_dominant": 0,
+        "expressed_all": 0
+      },
+      "total_frequency": 22,
+      "chinese": "TODO: endearing",
+      "vad": {
+        "valence": 7.17,
+        "arousal": 4.17,
+        "dominance": 6.26
+      },
+      "is_compound": false
+    },
+    {
+      "key": "passion",
+      "variants": [
+        "passion"
+      ],
+      "frequency": {
+        "evoked_dominant": 0,
+        "evoked_all": 18,
+        "expressed_dominant": 0,
+        "expressed_all": 4
+      },
+      "total_frequency": 22,
+      "chinese": "TODO: passion",
+      "vad": {
+        "valence": 7.53,
+        "arousal": 6.08,
+        "dominance": 6.23
+      },
+      "is_compound": false
+    },
+    {
+      "key": "sentimental",
+      "variants": [
+        "sentimental"
+      ],
+      "frequency": {
+        "evoked_dominant": 2,
+        "evoked_all": 7,
+        "expressed_dominant": 1,
+        "expressed_all": 12
+      },
+      "total_frequency": 22,
+      "chinese": "多愁善感的",
+      "vad": {
+        "valence": 6.27,
+        "arousal": 2.95,
+        "dominance": 6.73
+      },
+      "is_compound": false
+    },
+    {
+      "key": "sympathetic",
+      "variants": [
+        "sympathetic"
+      ],
+      "frequency": {
+        "evoked_dominant": 0,
+        "evoked_all": 4,
+        "expressed_dominant": 0,
+        "expressed_all": 18
+      },
+      "total_frequency": 22,
+      "chinese": "同情的",
+      "vad": {
+        "valence": 6.67,
+        "arousal": 3.29,
+        "dominance": 6.3
+      },
+      "is_compound": false
+    },
+    {
+      "key": "defeated",
+      "variants": [
+        "defeat",
+        "defeated"
+      ],
+      "frequency": {
+        "evoked_dominant": 0,
+        "evoked_all": 1,
+        "expressed_dominant": 0,
+        "expressed_all": 20
+      },
+      "total_frequency": 21,
+      "chinese": "TODO: defeated",
+      "vad": {
+        "valence": 2.59,
+        "arousal": 4.73,
+        "dominance": 2.43
+      },
+      "is_compound": false
+    },
+    {
+      "key": "dismay",
+      "variants": [
+        "dismay",
+        "dismayed"
+      ],
+      "frequency": {
+        "evoked_dominant": 0,
+        "evoked_all": 0,
+        "expressed_dominant": 3,
+        "expressed_all": 17
+      },
+      "total_frequency": 20,
+      "chinese": "TODO: dismay",
+      "vad": {
+        "valence": 3.1,
+        "arousal": 2.85,
+        "dominance": 3.95
+      },
+      "is_compound": false
+    },
+    {
+      "key": "mournful",
+      "variants": [
+        "mournful"
+      ],
+      "frequency": {
+        "evoked_dominant": 1,
+        "evoked_all": 12,
+        "expressed_dominant": 0,
+        "expressed_all": 7
+      },
+      "total_frequency": 20,
+      "chinese": "哀悼的",
+      "vad": {
+        "valence": 3.32,
+        "arousal": 2.78,
+        "dominance": 3.59
+      },
+      "is_compound": false
+    },
+    {
+      "key": "startle",
+      "variants": [
+        "startle",
+        "startlement"
+      ],
+      "frequency": {
+        "evoked_dominant": 1,
+        "evoked_all": 10,
+        "expressed_dominant": 1,
+        "expressed_all": 8
+      },
+      "total_frequency": 20,
+      "chinese": "TODO: startle",
+      "vad": {
+        "valence": 4.65,
+        "arousal": 4.4,
+        "dominance": 4.55
+      },
+      "is_compound": false
+    },
+    {
+      "key": "displeasure",
+      "variants": [
+        "displeasure"
+      ],
+      "frequency": {
+        "evoked_dominant": 0,
+        "evoked_all": 0,
+        "expressed_dominant": 4,
+        "expressed_all": 15
+      },
+      "total_frequency": 19,
+      "chinese": "TODO: displeasure",
+      "vad": {
+        "valence": 2.52,
+        "arousal": 4.81,
+        "dominance": 4.08
+      },
+      "is_compound": false
+    },
+    {
+      "key": "impressed",
+      "variants": [
+        "impressed"
+      ],
+      "frequency": {
+        "evoked_dominant": 0,
+        "evoked_all": 4,
+        "expressed_dominant": 1,
+        "expressed_all": 14
+      },
+      "total_frequency": 19,
+      "chinese": "印象深刻的",
+      "vad": {
+        "valence": 6.66,
+        "arousal": 4.9,
+        "dominance": 6.38
+      },
+      "is_compound": false
+    },
+    {
+      "key": "majestic",
+      "variants": [
+        "majestic"
+      ],
+      "frequency": {
+        "evoked_dominant": 0,
+        "evoked_all": 18,
+        "expressed_dominant": 0,
+        "expressed_all": 0
+      },
+      "total_frequency": 18,
+      "chinese": "TODO: majestic",
+      "vad": {
+        "valence": 7.14,
+        "arousal": 4.16,
+        "dominance": 6.63
+      },
+      "is_compound": false
+    },
+    {
+      "key": "alienation",
+      "variants": [
+        "alienation"
+      ],
+      "frequency": {
+        "evoked_dominant": 1,
+        "evoked_all": 12,
+        "expressed_dominant": 0,
+        "expressed_all": 4
+      },
+      "total_frequency": 17,
+      "chinese": "TODO: alienation",
+      "vad": {
+        "valence": 2.53,
+        "arousal": 5.14,
+        "dominance": 3.33
+      },
+      "is_compound": false
+    },
+    {
+      "key": "euphoric",
+      "variants": [
+        "euphoric"
+      ],
+      "frequency": {
+        "evoked_dominant": 0,
+        "evoked_all": 15,
+        "expressed_dominant": 1,
+        "expressed_all": 1
+      },
+      "total_frequency": 17,
+      "chinese": "欣快的",
+      "vad": {
+        "valence": 7.8,
+        "arousal": 5.25,
+        "dominance": 6.77
+      },
+      "is_compound": false
+    },
+    {
+      "key": "resentful",
+      "variants": [
+        "resentful"
+      ],
+      "frequency": {
+        "evoked_dominant": 0,
+        "evoked_all": 0,
+        "expressed_dominant": 3,
+        "expressed_all": 14
+      },
+      "total_frequency": 17,
+      "chinese": "怨恨的",
+      "vad": {
+        "valence": 3.0,
+        "arousal": 4.35,
+        "dominance": 4.12
+      },
+      "is_compound": false
+    },
+    {
+      "key": "pity",
+      "variants": [
+        "pity"
+      ],
+      "frequency": {
+        "evoked_dominant": 1,
+        "evoked_all": 11,
+        "expressed_dominant": 1,
+        "expressed_all": 2
+      },
+      "total_frequency": 15,
+      "chinese": "TODO: pity",
+      "vad": {
+        "valence": 3.18,
+        "arousal": 4.07,
+        "dominance": 4.52
+      },
+      "is_compound": false
+    },
+    {
+      "key": "bored",
+      "variants": [
+        "bored"
+      ],
+      "frequency": {
+        "evoked_dominant": 0,
+        "evoked_all": 5,
+        "expressed_dominant": 0,
+        "expressed_all": 8
+      },
+      "total_frequency": 13,
+      "chinese": "无聊的",
+      "vad": {
+        "valence": 2.95,
+        "arousal": 3.65,
+        "dominance": 4.96
+      },
+      "is_compound": false
+    },
+    {
+      "key": "numb",
+      "variants": [
+        "numb",
+        "numbness"
+      ],
+      "frequency": {
+        "evoked_dominant": 0,
+        "evoked_all": 1,
+        "expressed_dominant": 1,
+        "expressed_all": 11
+      },
+      "total_frequency": 13,
+      "chinese": "麻木的",
+      "vad": {
+        "valence": 3.79,
+        "arousal": 2.5,
+        "dominance": 4.04
+      },
+      "is_compound": false
+    },
+    {
+      "key": "romantic",
+      "variants": [
+        "romantic"
+      ],
+      "frequency": {
+        "evoked_dominant": 0,
+        "evoked_all": 10,
+        "expressed_dominant": 0,
+        "expressed_all": 3
+      },
+      "total_frequency": 13,
+      "chinese": "浪漫的",
+      "vad": {
+        "valence": 7.61,
+        "arousal": 5.12,
+        "dominance": 6.45
+      },
+      "is_compound": false
+    },
+    {
+      "key": "ecstatic",
+      "variants": [
+        "ecstatic"
+      ],
+      "frequency": {
+        "evoked_dominant": 0,
+        "evoked_all": 1,
+        "expressed_dominant": 3,
+        "expressed_all": 8
+      },
+      "total_frequency": 12,
+      "chinese": "狂喜的",
+      "vad": {
+        "valence": 6.45,
+        "arousal": 6.95,
+        "dominance": 5.63
+      },
+      "is_compound": false
+    },
+    {
+      "key": "humiliation",
+      "variants": [
+        "humiliated",
+        "humiliation"
+      ],
+      "frequency": {
+        "evoked_dominant": 0,
+        "evoked_all": 2,
+        "expressed_dominant": 4,
+        "expressed_all": 6
+      },
+      "total_frequency": 12,
+      "chinese": "羞辱",
+      "vad": {
+        "valence": 2.27,
+        "arousal": 5.43,
+        "dominance": 3.26
+      },
+      "is_compound": false
+    },
+    {
+      "key": "bitter",
+      "variants": [
+        "bitter",
+        "bitterness"
+      ],
+      "frequency": {
+        "evoked_dominant": 0,
+        "evoked_all": 0,
+        "expressed_dominant": 1,
+        "expressed_all": 10
+      },
+      "total_frequency": 11,
+      "chinese": "苦涩的",
+      "vad": {
+        "valence": 3.63,
+        "arousal": 4.64,
+        "dominance": 4.58
+      },
+      "is_compound": false
+    },
+    {
+      "key": "disdainful",
+      "variants": [
+        "disdainful"
+      ],
+      "frequency": {
+        "evoked_dominant": 0,
+        "evoked_all": 0,
+        "expressed_dominant": 0,
+        "expressed_all": 11
+      },
+      "total_frequency": 11,
+      "chinese": "不屑的",
+      "vad": {
+        "valence": 3.13,
+        "arousal": 4.7,
+        "dominance": 4.48
+      },
+      "is_compound": false
+    },
+    {
+      "key": "guilty",
+      "variants": [
+        "guilty"
+      ],
+      "frequency": {
+        "evoked_dominant": 0,
+        "evoked_all": 3,
+        "expressed_dominant": 0,
+        "expressed_all": 8
+      },
+      "total_frequency": 11,
+      "chinese": "内疚的",
+      "vad": {
+        "valence": 3.09,
+        "arousal": 4.65,
+        "dominance": 4.5
+      },
+      "is_compound": false
+    },
+    {
+      "key": "desolate",
+      "variants": [
+        "desolate"
+      ],
+      "frequency": {
+        "evoked_dominant": 0,
+        "evoked_all": 10,
+        "expressed_dominant": 0,
+        "expressed_all": 0
+      },
+      "total_frequency": 10,
+      "chinese": "TODO: desolate",
+      "vad": {
+        "valence": 2.95,
+        "arousal": 3.22,
+        "dominance": 2.94
+      },
+      "is_compound": false
+    },
+    {
+      "key": "joyous",
+      "variants": [
+        "joyous"
+      ],
+      "frequency": {
+        "evoked_dominant": 0,
+        "evoked_all": 7,
+        "expressed_dominant": 0,
+        "expressed_all": 3
+      },
+      "total_frequency": 10,
+      "chinese": "TODO: joyous",
+      "vad": {
+        "valence": 7.45,
+        "arousal": 6.62,
+        "dominance": 6.25
+      },
+      "is_compound": false
+    },
+    {
+      "key": "gratification",
+      "variants": [
+        "gratification"
+      ],
+      "frequency": {
+        "evoked_dominant": 0,
+        "evoked_all": 8,
+        "expressed_dominant": 0,
+        "expressed_all": 1
+      },
+      "total_frequency": 9,
+      "chinese": "TODO: gratification",
+      "vad": {
+        "valence": 7.71,
+        "arousal": 4.53,
+        "dominance": 6.18
+      },
+      "is_compound": false
+    },
+    {
+      "key": "irritable",
+      "variants": [
+        "irritable"
+      ],
+      "frequency": {
+        "evoked_dominant": 0,
+        "evoked_all": 1,
+        "expressed_dominant": 1,
+        "expressed_all": 7
+      },
+      "total_frequency": 9,
+      "chinese": "TODO: irritable",
+      "vad": {
+        "valence": 2.85,
+        "arousal": 6.37,
+        "dominance": 4.23
+      },
+      "is_compound": false
+    },
+    {
+      "key": "jealous",
+      "variants": [
+        "jealous",
+        "jealousy"
+      ],
+      "frequency": {
+        "evoked_dominant": 0,
+        "evoked_all": 0,
+        "expressed_dominant": 3,
+        "expressed_all": 6
+      },
+      "total_frequency": 9,
+      "chinese": "嫉妒的",
+      "vad": {
+        "valence": 2.38,
+        "arousal": 5.9,
+        "dominance": 4.68
+      },
+      "is_compound": false
+    },
+    {
+      "key": "devastation",
+      "variants": [
+        "devastated",
+        "devastation"
+      ],
+      "frequency": {
+        "evoked_dominant": 2,
+        "evoked_all": 2,
+        "expressed_dominant": 0,
+        "expressed_all": 4
+      },
+      "total_frequency": 8,
+      "chinese": "极度悲伤的",
+      "vad": {
+        "valence": 2.91,
+        "arousal": 5.48,
+        "dominance": 3.09
+      },
+      "is_compound": false
+    },
+    {
+      "key": "insecure",
+      "variants": [
+        "insecure",
+        "insecurity"
+      ],
+      "frequency": {
+        "evoked_dominant": 0,
+        "evoked_all": 0,
+        "expressed_dominant": 0,
+        "expressed_all": 8
+      },
+      "total_frequency": 8,
+      "chinese": "不安全的",
+      "vad": {
+        "valence": 2.3,
+        "arousal": 4.57,
+        "dominance": 3.62
+      },
+      "is_compound": false
+    },
+    {
+      "key": "outraged",
+      "variants": [
+        "outraged"
+      ],
+      "frequency": {
+        "evoked_dominant": 0,
+        "evoked_all": 0,
+        "expressed_dominant": 0,
+        "expressed_all": 8
+      },
+      "total_frequency": 8,
+      "chinese": "愤怒的",
+      "vad": {
+        "valence": 3.21,
+        "arousal": 5.65,
+        "dominance": 4.47
+      },
+      "is_compound": false
+    },
+    {
+      "key": "discontent",
+      "variants": [
+        "discontent"
+      ],
+      "frequency": {
+        "evoked_dominant": 0,
+        "evoked_all": 0,
+        "expressed_dominant": 2,
+        "expressed_all": 5
+      },
+      "total_frequency": 7,
+      "chinese": "不满的",
+      "vad": {
+        "valence": 2.75,
+        "arousal": 4.67,
+        "dominance": 3.68
+      },
+      "is_compound": false
+    },
+    {
+      "key": "upset",
+      "variants": [
+        "upset"
+      ],
+      "frequency": {
+        "evoked_dominant": 0,
+        "evoked_all": 0,
+        "expressed_dominant": 1,
+        "expressed_all": 6
+      },
+      "total_frequency": 7,
+      "chinese": "心烦的",
+      "vad": {
+        "valence": 2.45,
+        "arousal": 4.49,
+        "dominance": 4.3
+      },
+      "is_compound": false
+    },
+    {
+      "key": "delightful",
+      "variants": [
+        "delightful"
+      ],
+      "frequency": {
+        "evoked_dominant": 0,
+        "evoked_all": 6,
+        "expressed_dominant": 0,
+        "expressed_all": 0
+      },
+      "total_frequency": 6,
+      "chinese": "TODO: delightful",
+      "vad": {
+        "valence": 7.38,
+        "arousal": 6.16,
+        "dominance": 6.76
+      },
+      "is_compound": false
+    },
+    {
+      "key": "dislike",
+      "variants": [
+        "dislike"
+      ],
+      "frequency": {
+        "evoked_dominant": 0,
+        "evoked_all": 0,
+        "expressed_dominant": 2,
+        "expressed_all": 4
+      },
+      "total_frequency": 6,
+      "chinese": "TODO: dislike",
+      "vad": {
+        "valence": 3.25,
+        "arousal": 4.27,
+        "dominance": 5.81
+      },
+      "is_compound": false
+    },
+    {
+      "key": "displeased",
+      "variants": [
+        "displeased"
+      ],
+      "frequency": {
+        "evoked_dominant": 0,
+        "evoked_all": 0,
+        "expressed_dominant": 0,
+        "expressed_all": 6
+      },
+      "total_frequency": 6,
+      "chinese": "不悦的",
+      "vad": {
+        "valence": 3.41,
+        "arousal": 4.22,
+        "dominance": 5.0
+      },
+      "is_compound": false
+    },
+    {
+      "key": "tragic",
+      "variants": [
+        "tragic"
+      ],
+      "frequency": {
+        "evoked_dominant": 0,
+        "evoked_all": 6,
+        "expressed_dominant": 0,
+        "expressed_all": 0
+      },
+      "total_frequency": 6,
+      "chinese": "TODO: tragic",
+      "vad": {
+        "valence": 3.52,
+        "arousal": 5.36,
+        "dominance": 4.2
+      },
+      "is_compound": false
+    },
+    {
+      "key": "discouraged",
+      "variants": [
+        "discouraged",
+        "discouragement"
+      ],
+      "frequency": {
+        "evoked_dominant": 0,
+        "evoked_all": 0,
+        "expressed_dominant": 0,
+        "expressed_all": 5
+      },
+      "total_frequency": 5,
+      "chinese": "气馁的",
+      "vad": {
+        "valence": 3.18,
+        "arousal": 3.38,
+        "dominance": 3.5
+      },
+      "is_compound": false
+    },
+    {
+      "key": "glad",
+      "variants": [
+        "glad",
+        "gladness"
+      ],
+      "frequency": {
+        "evoked_dominant": 0,
+        "evoked_all": 1,
+        "expressed_dominant": 1,
+        "expressed_all": 2
+      },
+      "total_frequency": 4,
+      "chinese": "高兴的",
+      "vad": {
+        "valence": 7.55,
+        "arousal": 3.71,
+        "dominance": 7.0
+      },
+      "is_compound": false
+    },
+    {
+      "key": "glee",
+      "variants": [
+        "glee"
+      ],
+      "frequency": {
+        "evoked_dominant": 0,
+        "evoked_all": 1,
+        "expressed_dominant": 1,
+        "expressed_all": 2
+      },
+      "total_frequency": 4,
+      "chinese": "TODO: glee",
+      "vad": {
+        "valence": 6.95,
+        "arousal": 4.76,
+        "dominance": 6.79
+      },
+      "is_compound": false
+    },
+    {
+      "key": "hatred",
+      "variants": [
+        "hatred"
+      ],
+      "frequency": {
+        "evoked_dominant": 0,
+        "evoked_all": 0,
+        "expressed_dominant": 1,
+        "expressed_all": 3
+      },
+      "total_frequency": 4,
+      "chinese": "TODO: hatred",
+      "vad": {
+        "valence": 2.38,
+        "arousal": 5.22,
+        "dominance": 4.0
+      },
+      "is_compound": false
+    },
+    {
+      "key": "solace",
+      "variants": [
+        "solace"
+      ],
+      "frequency": {
+        "evoked_dominant": 0,
+        "evoked_all": 4,
+        "expressed_dominant": 0,
+        "expressed_all": 0
+      },
+      "total_frequency": 4,
+      "chinese": "TODO: solace",
+      "vad": {
+        "valence": 6.37,
+        "arousal": 4.35,
+        "dominance": 5.58
+      },
+      "is_compound": false
+    },
+    {
+      "key": "apathy",
+      "variants": [
+        "apathy"
+      ],
+      "frequency": {
+        "evoked_dominant": 0,
+        "evoked_all": 1,
+        "expressed_dominant": 1,
+        "expressed_all": 1
+      },
+      "total_frequency": 3,
+      "chinese": "冷漠",
+      "vad": {
+        "valence": 3.68,
+        "arousal": 3.8,
+        "dominance": 5.15
+      },
+      "is_compound": false
+    },
+    {
+      "key": "ashamed",
+      "variants": [
+        "ashamed"
+      ],
+      "frequency": {
+        "evoked_dominant": 0,
+        "evoked_all": 0,
+        "expressed_dominant": 0,
+        "expressed_all": 3
+      },
+      "total_frequency": 3,
+      "chinese": "羞愧的",
+      "vad": {
+        "valence": 2.52,
+        "arousal": 5.65,
+        "dominance": 4.63
+      },
+      "is_compound": false
+    },
+    {
+      "key": "envy",
+      "variants": [
+        "envy"
+      ],
+      "frequency": {
+        "evoked_dominant": 0,
+        "evoked_all": 1,
+        "expressed_dominant": 0,
+        "expressed_all": 2
+      },
+      "total_frequency": 3,
+      "chinese": "嫉妒",
+      "vad": {
+        "valence": 3.05,
+        "arousal": 4.35,
+        "dominance": 3.16
+      },
+      "is_compound": false
+    },
+    {
+      "key": "grieving",
+      "variants": [
+        "grieving"
+      ],
+      "frequency": {
+        "evoked_dominant": 0,
+        "evoked_all": 0,
+        "expressed_dominant": 0,
+        "expressed_all": 3
+      },
+      "total_frequency": 3,
+      "chinese": "悲伤的",
+      "vad": {
+        "valence": 2.9,
+        "arousal": 5.05,
+        "dominance": 3.23
+      },
+      "is_compound": false
+    },
+    {
+      "key": "mischief",
+      "variants": [
+        "mischief"
+      ],
+      "frequency": {
+        "evoked_dominant": 0,
+        "evoked_all": 1,
+        "expressed_dominant": 1,
+        "expressed_all": 1
+      },
+      "total_frequency": 3,
+      "chinese": "TODO: mischief",
+      "vad": {
+        "valence": 4.78,
+        "arousal": 5.77,
+        "dominance": 4.97
+      },
+      "is_compound": false
+    },
+    {
+      "key": "pleasurable",
+      "variants": [
+        "pleasurable"
+      ],
+      "frequency": {
+        "evoked_dominant": 0,
+        "evoked_all": 3,
+        "expressed_dominant": 0,
+        "expressed_all": 0
+      },
+      "total_frequency": 3,
+      "chinese": "TODO: pleasurable",
+      "vad": {
+        "valence": 7.75,
+        "arousal": 6.33,
+        "dominance": 6.76
+      },
+      "is_compound": false
+    },
+    {
+      "key": "troubled",
+      "variants": [
+        "troubled"
+      ],
+      "frequency": {
+        "evoked_dominant": 0,
+        "evoked_all": 1,
+        "expressed_dominant": 0,
+        "expressed_all": 2
+      },
+      "total_frequency": 3,
+      "chinese": "烦恼的",
+      "vad": {
+        "valence": 3.11,
+        "arousal": 4.45,
+        "dominance": 3.83
+      },
+      "is_compound": false
+    },
+    {
+      "key": "vengeful",
+      "variants": [
+        "vengeful"
+      ],
+      "frequency": {
+        "evoked_dominant": 0,
+        "evoked_all": 0,
+        "expressed_dominant": 0,
+        "expressed_all": 3
+      },
+      "total_frequency": 3,
+      "chinese": "报复的",
+      "vad": {
+        "valence": 2.16,
+        "arousal": 5.14,
+        "dominance": 3.92
+      },
+      "is_compound": false
+    },
+    {
+      "key": "abandonment",
+      "variants": [
+        "abandonment"
+      ],
+      "frequency": {
+        "evoked_dominant": 0,
+        "evoked_all": 2,
+        "expressed_dominant": 0,
+        "expressed_all": 0
+      },
+      "total_frequency": 2,
+      "chinese": "TODO: abandonment",
+      "vad": {
+        "valence": 2.63,
+        "arousal": 4.95,
+        "dominance": 2.64
+      },
+      "is_compound": false
+    },
+    {
+      "key": "elated",
+      "variants": [
+        "elated"
+      ],
+      "frequency": {
+        "evoked_dominant": 0,
+        "evoked_all": 0,
+        "expressed_dominant": 0,
+        "expressed_all": 2
+      },
+      "total_frequency": 2,
+      "chinese": "兴高采烈的",
+      "vad": {
+        "valence": 6.56,
+        "arousal": 5.14,
+        "dominance": 6.86
+      },
+      "is_compound": false
+    },
+    {
+      "key": "enraged",
+      "variants": [
+        "enraged"
+      ],
+      "frequency": {
+        "evoked_dominant": 0,
+        "evoked_all": 0,
+        "expressed_dominant": 0,
+        "expressed_all": 2
+      },
+      "total_frequency": 2,
+      "chinese": "TODO: enraged",
+      "vad": {
+        "valence": 2.33,
+        "arousal": 5.22,
+        "dominance": 4.4
+      },
+      "is_compound": false
+    },
+    {
+      "key": "frightened",
+      "variants": [
+        "frightened"
+      ],
+      "frequency": {
+        "evoked_dominant": 0,
+        "evoked_all": 0,
+        "expressed_dominant": 0,
+        "expressed_all": 2
+      },
+      "total_frequency": 2,
+      "chinese": "受惊的",
+      "vad": {
+        "valence": 2.45,
+        "arousal": 5.61,
+        "dominance": 3.05
+      },
+      "is_compound": false
+    },
+    {
+      "key": "giddy",
+      "variants": [
+        "giddy"
+      ],
+      "frequency": {
+        "evoked_dominant": 1,
+        "evoked_all": 1,
+        "expressed_dominant": 0,
+        "expressed_all": 0
+      },
+      "total_frequency": 2,
+      "chinese": "头晕目眩的",
+      "vad": {
+        "valence": 6.17,
+        "arousal": 5.32,
+        "dominance": 6.4
+      },
+      "is_compound": false
+    },
+    {
+      "key": "gloom",
+      "variants": [
+        "gloom"
+      ],
+      "frequency": {
+        "evoked_dominant": 0,
+        "evoked_all": 2,
+        "expressed_dominant": 0,
+        "expressed_all": 0
+      },
+      "total_frequency": 2,
+      "chinese": "TODO: gloom",
+      "vad": {
+        "valence": 2.89,
+        "arousal": 3.9,
+        "dominance": 4.07
+      },
+      "is_compound": false
+    },
+    {
+      "key": "heartache",
+      "variants": [
+        "heartache"
+      ],
+      "frequency": {
+        "evoked_dominant": 0,
+        "evoked_all": 0,
+        "expressed_dominant": 0,
+        "expressed_all": 2
+      },
+      "total_frequency": 2,
+      "chinese": "TODO: heartache",
+      "vad": {
+        "valence": 3.23,
+        "arousal": 5.24,
+        "dominance": 3.32
+      },
+      "is_compound": false
+    },
+    {
+      "key": "heartbroken",
+      "variants": [
+        "heartbroken"
+      ],
+      "frequency": {
+        "evoked_dominant": 0,
+        "evoked_all": 0,
+        "expressed_dominant": 0,
+        "expressed_all": 2
+      },
+      "total_frequency": 2,
+      "chinese": "心碎的",
+      "vad": {
+        "valence": 1.95,
+        "arousal": 6.6,
+        "dominance": 3.65
+      },
+      "is_compound": false
+    },
+    {
+      "key": "hollow",
+      "variants": [
+        "hollow"
+      ],
+      "frequency": {
+        "evoked_dominant": 0,
+        "evoked_all": 2,
+        "expressed_dominant": 0,
+        "expressed_all": 0
+      },
+      "total_frequency": 2,
+      "chinese": "TODO: hollow",
+      "vad": {
+        "valence": 4.67,
+        "arousal": 3.41,
+        "dominance": 4.71
+      },
+      "is_compound": false
+    },
+    {
+      "key": "scornful",
+      "variants": [
+        "scorn",
+        "scornful"
+      ],
+      "frequency": {
+        "evoked_dominant": 0,
+        "evoked_all": 0,
+        "expressed_dominant": 0,
+        "expressed_all": 2
+      },
+      "total_frequency": 2,
+      "chinese": "轻蔑的",
+      "vad": {
+        "valence": 2.5,
+        "arousal": 4.71,
+        "dominance": 5.04
+      },
+      "is_compound": false
+    },
+    {
+      "key": "adoration",
+      "variants": [
+        "adoration"
+      ],
+      "frequency": {
+        "evoked_dominant": 0,
+        "evoked_all": 0,
+        "expressed_dominant": 0,
+        "expressed_all": 1
+      },
+      "total_frequency": 1,
+      "chinese": "TODO: adoration",
+      "vad": {
+        "valence": 6.47,
+        "arousal": 4.36,
+        "dominance": 6.54
+      },
+      "is_compound": false
+    },
+    {
+      "key": "appalled",
+      "variants": [
+        "appalled"
+      ],
+      "frequency": {
+        "evoked_dominant": 0,
+        "evoked_all": 0,
+        "expressed_dominant": 0,
+        "expressed_all": 1
+      },
+      "total_frequency": 1,
+      "chinese": "TODO: appalled",
+      "vad": {
+        "valence": 3.62,
+        "arousal": 4.91,
+        "dominance": 4.11
+      },
+      "is_compound": false
+    },
+    {
+      "key": "bereavement",
+      "variants": [
+        "bereavement"
+      ],
+      "frequency": {
+        "evoked_dominant": 0,
+        "evoked_all": 0,
+        "expressed_dominant": 0,
+        "expressed_all": 1
+      },
+      "total_frequency": 1,
+      "chinese": "TODO: bereavement",
+      "vad": {
+        "valence": 3.2,
+        "arousal": 4.45,
+        "dominance": 3.97
+      },
+      "is_compound": false
+    },
+    {
+      "key": "empty",
+      "variants": [
+        "empty"
+      ],
+      "frequency": {
+        "evoked_dominant": 0,
+        "evoked_all": 1,
+        "expressed_dominant": 0,
+        "expressed_all": 0
+      },
+      "total_frequency": 1,
+      "chinese": "TODO: empty",
+      "vad": {
+        "valence": 3.78,
+        "arousal": 2.25,
+        "dominance": 3.61
+      },
+      "is_compound": false
+    },
+    {
+      "key": "hysteria",
+      "variants": [
+        "hysteria"
+      ],
+      "frequency": {
+        "evoked_dominant": 0,
+        "evoked_all": 0,
+        "expressed_dominant": 0,
+        "expressed_all": 1
+      },
+      "total_frequency": 1,
+      "chinese": "TODO: hysteria",
+      "vad": {
+        "valence": 3.79,
+        "arousal": 5.59,
+        "dominance": 3.46
+      },
+      "is_compound": false
+    },
+    {
+      "key": "jittery",
+      "variants": [
+        "jittery"
+      ],
+      "frequency": {
+        "evoked_dominant": 0,
+        "evoked_all": 1,
+        "expressed_dominant": 0,
+        "expressed_all": 0
+      },
+      "total_frequency": 1,
+      "chinese": "紧张的",
+      "vad": {
+        "valence": 3.35,
+        "arousal": 4.89,
+        "dominance": 3.5
+      },
+      "is_compound": false
+    },
+    {
+      "key": "mystified",
+      "variants": [
+        "mystified"
+      ],
+      "frequency": {
+        "evoked_dominant": 0,
+        "evoked_all": 1,
+        "expressed_dominant": 0,
+        "expressed_all": 0
+      },
+      "total_frequency": 1,
+      "chinese": "困惑的",
+      "vad": {
+        "valence": 6.05,
+        "arousal": 5.8,
+        "dominance": 4.67
+      },
+      "is_compound": false
+    },
+    {
+      "key": "unhappy",
+      "variants": [
+        "unhappy"
+      ],
+      "frequency": {
+        "evoked_dominant": 0,
+        "evoked_all": 0,
+        "expressed_dominant": 0,
+        "expressed_all": 1
+      },
+      "total_frequency": 1,
+      "chinese": "不快乐的",
+      "vad": {
+        "valence": 1.84,
+        "arousal": 5.1,
+        "dominance": 3.71
+      },
+      "is_compound": false
+    }
+  ],
+  "metadata": {
+    "total_groups": 239,
+    "total_variants": 357,
+    "total_frequency": 340462,
+    "todo_translations": 49,
+    "filter_pipeline": {
+      "original": 1384,
+      "with_vad": 893,
+      "non_compound": 893,
+      "final_emotion": 239
+    },
+    "removed_counts": {
+      "no_vad": 491,
+      "compounds": 0,
+      "manually_excluded": 646,
+      "valence_too_neutral": 8,
+      "arousal_too_low": 0
+    },
+    "vad_thresholds": {
+      "valence_delta_min": 1.5,
+      "arousal_min": 4.0
+    }
+  }
+}

@@ -1,0 +1,409 @@
+{
+  "task": "evoked",
+  "model_name": "gpt-6.1-sol",
+  "results": [
+    {
+      "sample_id": 0,
+      "sample_video_name": "0.mp4",
+      "dominant_emotion(gpt-6.1-sol)": "Calmness",
+      "all_emotions(gpt-6.1-sol)": [
+        "(calmness",
+        "relaxation",
+        "peacefulness",
+        "comfort)"
+      ],
+      "gt_domain": "evoked",
+      "gt_ov_emotions": [
+        "calm",
+        "engaged",
+        "curious",
+        "satisfied",
+        "hopeless"
+      ],
+      "anchor_type": "golden_anchor",
+      "F_VAD": 0.4469428231997924,
+      "F_EW": 0.5666666666666667,
+      "ov_evaluation": {
+        "parsing": {
+          "dominant": "calmness",
+          "emotions": [
+            "calmness",
+            "relaxation",
+            "peacefulness",
+            "comfort"
+          ],
+          "source": "fields",
+          "dominant_injected": false
+        },
+        "gt_ov_emotions": [
+          "calm",
+          "engaged",
+          "curious",
+          "satisfied",
+          "hopeless"
+        ],
+        "canonical_prediction": [
+          "calm",
+          "peaceful"
+        ],
+        "canonical_gt": [
+          "calm",
+          "engaged",
+          "curious",
+          "satisfied",
+          "hopeless"
+        ],
+        "unmapped_prediction": [
+          "relaxation"
+        ],
+        "unmapped_gt": [],
+        "wheels": {
+          "plutchik8": {
+            "precision": 1.0,
+            "recall": 0.3333333333333333,
+            "f1": 0.5,
+            "pred_groups": [
+              "trust"
+            ],
+            "gt_groups": [
+              "anticipation",
+              "joy",
+              "trust"
+            ]
+          },
+          "parrott6": {
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1": 0.6666666666666666,
+            "pred_groups": [
+              "joy"
+            ],
+            "gt_groups": [
+              "joy",
+              "surprise"
+            ]
+          },
+          "shaver6": {
+            "precision": 1.0,
+            "recall": 0.3333333333333333,
+            "f1": 0.5,
+            "pred_groups": [
+              "love"
+            ],
+            "gt_groups": [
+              "joy",
+              "love",
+              "surprise"
+            ]
+          },
+          "geneva20": {
+            "precision": 1.0,
+            "recall": 0.3333333333333333,
+            "f1": 0.5,
+            "pred_groups": [
+              "contentment"
+            ],
+            "gt_groups": [
+              "contentment",
+              "hope",
+              "interest"
+            ]
+          },
+          "russell8": {
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1": 0.6666666666666666,
+            "pred_groups": [
+              "pleasant_low_arousal",
+              "pleasant_mid_arousal"
+            ],
+            "gt_groups": [
+              "pleasant_high_arousal",
+              "pleasant_low_arousal",
+              "pleasant_mid_arousal",
+              "unpleasant_mid_arousal"
+            ]
+          }
+        },
+        "vad": {
+          "P_vad": 0.8596796086988333,
+          "R_vad": 0.4472017785498325,
+          "F_vad": 0.58834757881511,
+          "cardinality_factor": 0.7596577929323739,
+          "pred_clusters": [
+            [
+              "calm"
+            ],
+            [
+              "peaceful"
+            ]
+          ],
+          "gt_clusters": [
+            [
+              "calm"
+            ],
+            [
+              "engaged"
+            ],
+            [
+              "curious"
+            ],
+            [
+              "satisfied"
+            ],
+            [
+              "hopeless"
+            ]
+          ],
+          "pred_reduced": [
+            "calm",
+            "peaceful"
+          ],
+          "gt_reduced": [
+            "calm",
+            "engaged",
+            "curious",
+            "satisfied",
+            "hopeless"
+          ],
+          "unmapped_prediction": [
+            "relaxation"
+          ],
+          "unmapped_gt": []
+        }
+      }
+    },
+    {
+      "sample_id": 1,
+      "sample_video_name": "1.mp4",
+      "dominant_emotion(gpt-6.1-sol)": "Interest",
+      "all_emotions(gpt-6.1-sol)": [
+        "(interest",
+        "engagement",
+        "enjoyment",
+        "curiosity",
+        "focus)"
+      ],
+      "gt_domain": "evoked",
+      "gt_ov_emotions": [
+        "amused",
+        "engaged",
+        "exciting",
+        "playful"
+      ],
+      "anchor_type": "golden_anchor",
+      "F_VAD": 0.7184511184625276,
+      "F_EW": 0.6599999999999999,
+      "ov_evaluation": {
+        "parsing": {
+          "dominant": "interest",
+          "emotions": [
+            "interest",
+            "engagement",
+            "enjoyment",
+            "curiosity",
+            "focus"
+          ],
+          "source": "fields",
+          "dominant_injected": false
+        },
+        "gt_ov_emotions": [
+          "amused",
+          "engaged",
+          "exciting",
+          "playful"
+        ],
+        "canonical_prediction": [
+          "interested",
+          "engaged",
+          "curious",
+          "attentive"
+        ],
+        "canonical_gt": [
+          "amused",
+          "engaged",
+          "exciting",
+          "playful"
+        ],
+        "unmapped_prediction": [
+          "enjoyment"
+        ],
+        "unmapped_gt": [],
+        "wheels": {
+          "plutchik8": {
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1": 0.6666666666666666,
+            "pred_groups": [
+              "anticipation"
+            ],
+            "gt_groups": [
+              "anticipation",
+              "joy"
+            ]
+          },
+          "parrott6": {
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1": 0.6666666666666666,
+            "pred_groups": [
+              "surprise"
+            ],
+            "gt_groups": [
+              "joy",
+              "surprise"
+            ]
+          },
+          "shaver6": {
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1": 0.6666666666666666,
+            "pred_groups": [
+              "surprise"
+            ],
+            "gt_groups": [
+              "joy",
+              "surprise"
+            ]
+          },
+          "geneva20": {
+            "precision": 1.0,
+            "recall": 0.3333333333333333,
+            "f1": 0.5,
+            "pred_groups": [
+              "interest"
+            ],
+            "gt_groups": [
+              "amusement",
+              "hope",
+              "interest"
+            ]
+          },
+          "russell8": {
+            "precision": 0.6666666666666666,
+            "recall": 1.0,
+            "f1": 0.8,
+            "pred_groups": [
+              "pleasant_high_arousal",
+              "pleasant_low_arousal",
+              "pleasant_mid_arousal"
+            ],
+            "gt_groups": [
+              "pleasant_high_arousal",
+              "pleasant_mid_arousal"
+            ]
+          }
+        },
+        "vad": {
+          "P_vad": 0.8583558255411483,
+          "R_vad": 0.7201643798656258,
+          "F_vad": 0.7832111222746032,
+          "cardinality_factor": 0.9173147546424016,
+          "pred_clusters": [
+            [
+              "interested",
+              "attentive"
+            ],
+            [
+              "engaged"
+            ],
+            [
+              "curious"
+            ]
+          ],
+          "gt_clusters": [
+            [
+              "amused"
+            ],
+            [
+              "engaged"
+            ],
+            [
+              "exciting"
+            ],
+            [
+              "playful"
+            ]
+          ],
+          "pred_reduced": [
+            "interested",
+            "engaged",
+            "curious"
+          ],
+          "gt_reduced": [
+            "amused",
+            "engaged",
+            "exciting",
+            "playful"
+          ],
+          "unmapped_prediction": [
+            "enjoyment"
+          ],
+          "unmapped_gt": []
+        }
+      }
+    }
+  ],
+  "dataset_version": "e3mo-bench-human-anchor-renumbered-v1",
+  "summary": {
+    "ov_evaluation": {
+      "sample_count": 2,
+      "mean_F_VAD": 0.58269697083116,
+      "mean_F_EW": 0.6133333333333333,
+      "averaging": "macro over every input result; empty/failed predictions remain in denominator",
+      "gt_source": "embedded",
+      "gt_records_without_prediction": null,
+      "empty_prediction_count": 0,
+      "empty_mapped_prediction_count": 0,
+      "empty_mapped_gt_count": 0,
+      "model_name": "gpt-6.1-sol",
+      "prediction_fields": [
+        "dominant_emotion(gpt-6.1-sol)",
+        "all_emotions(gpt-6.1-sol)",
+        "raw_output(gpt-6.1-sol)"
+      ],
+      "parse_stats": {
+        "fields": 2
+      },
+      "unmapped_prediction_counts": {
+        "relaxation": 1,
+        "enjoyment": 1
+      },
+      "unmapped_gt_counts": {},
+      "wheel_mean_F1": {
+        "plutchik8": 0.5833333333333333,
+        "parrott6": 0.6666666666666666,
+        "shaver6": 0.5833333333333333,
+        "geneva20": 0.5,
+        "russell8": 0.7333333333333334
+      },
+      "parameters": {
+        "tau_dup": 0.7759801808033833,
+        "sigma_s": 1.2882903529078698,
+        "gamma": 2.0,
+        "beta": 0.3,
+        "vad_mean": [
+          4.775062761506276,
+          4.799205020920502,
+          5.045774058577406
+        ],
+        "vad_population_std": [
+          2.020259702078775,
+          1.0063022100158283,
+          1.3263518907408443
+        ],
+        "strict_vad_terms": 239
+      },
+      "resource_sha256": {
+        "merged_ov_emotions_strict.json": "0e061b32cf36e17f491d47d78737a07784102d8824eeac78f0a3410474716d75",
+        "emotion_wheels/emotion_alias_map.json": "c7c3a1213cf88ffaf46e5f61da9c0d8c0841c5921d923d9b2439dfa07a3397c1",
+        "emotion_wheels/plutchik8_mapping.json": "40dd87cfad559b89f41eb15195fab801e2e6b3d4882698d00b2c4a9d5e4c0b3c",
+        "emotion_wheels/parrott6_mapping.json": "0b457413ad41aea813b691aa33885af9fd4f8cb37e7a8dbf302ca36c8582a728",
+        "emotion_wheels/shaver6_mapping.json": "4e7a7dd00b5b266428311954cecbb03e57ed452169de4ac15d6d32f1bffb4052",
+        "emotion_wheels/geneva20_mapping.json": "f95af29cfc2de7ba835ed9f80a0b0743d31756a529b6738a116ba1c36b6e1994",
+        "emotion_wheels/russell8_mapping.json": "62e413152f9e6c3227346f98812376b8c4d7015fb87b3f23f203f9daba15752d"
+      },
+      "gt_file": null
+    }
+  }
+}

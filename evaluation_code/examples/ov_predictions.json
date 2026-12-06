@@ -1,0 +1,47 @@
+{
+  "task": "evoked",
+  "model_name": "gpt-6.1-sol",
+  "results": [
+    {
+      "sample_id": 0,
+      "sample_video_name": "0.mp4",
+      "dominant_emotion(gpt-6.1-sol)": "Calmness",
+      "all_emotions(gpt-6.1-sol)": [
+        "(calmness",
+        "relaxation",
+        "peacefulness",
+        "comfort)"
+      ],
+      "gt_domain": "evoked",
+      "gt_ov_emotions": [
+        "calm",
+        "engaged",
+        "curious",
+        "satisfied",
+        "hopeless"
+      ],
+      "anchor_type": "golden_anchor"
+    },
+    {
+      "sample_id": 1,
+      "sample_video_name": "1.mp4",
+      "dominant_emotion(gpt-6.1-sol)": "Interest",
+      "all_emotions(gpt-6.1-sol)": [
+        "(interest",
+        "engagement",
+        "enjoyment",
+        "curiosity",
+        "focus)"
+      ],
+      "gt_domain": "evoked",
+      "gt_ov_emotions": [
+        "amused",
+        "engaged",
+        "exciting",
+        "playful"
+      ],
+      "anchor_type": "golden_anchor"
+    }
+  ],
+  "dataset_version": "e3mo-bench-human-anchor-renumbered-v1"
+}
