@@ -1,0 +1,19 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VAD Management</title><link rel="stylesheet" href="{{ url_for('static',filename='css/style.css') }}"></head><body><main class="container"><h1>VAD annotation management</h1>
+<p>Completion uses the latest offline candidate mean uncertainty. Scores and reliability are shown here rather than on the annotation page.</p>
+<label>Perspective <select id="pool"><option>evoked</option><option>expressed</option></select></label>
+<label>Dimension <select id="dim"><option>valence</option><option>arousal</option><option>dominance</option></select></label>
+<button id="load" class="btn-primary">Refresh report</button> <a id="export" href="#">Export offline scores</a>
+<p id="status"></p><pre id="report" style="white-space:pre-wrap;overflow-wrap:anywhere"></pre></main><script>
+const query = () => new URLSearchParams({pool_type:document.getElementById('pool').value,dimension:document.getElementById('dim').value});
+document.getElementById('load').onclick = async () => {
+ document.getElementById('status').textContent = 'Loading…';
+ try {
+  const response = await fetch('/api/admin/report?'+query()); const data = await response.json();
+  if (!response.ok || !data.success) throw new Error(data.error || 'Report failed');
+  document.getElementById('report').textContent = JSON.stringify(data,null,2);
+  document.getElementById('export').href = '/api/export_batch_json?'+query();
+  document.getElementById('status').textContent = 'Offline and provisional online estimates are reported separately.';
+ } catch (error) { document.getElementById('status').textContent = error.message; }
+};
+</script></body></html>

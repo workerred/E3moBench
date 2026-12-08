@@ -1,0 +1,14 @@
+# Bytecode can embed absolute paths from the machine that generated it.
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local secrets and generated inference/evaluation results.
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+outputs/
+results/
+*.log

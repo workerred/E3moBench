@@ -24,7 +24,7 @@ def reject_legacy_anchor(record: dict) -> None:
     for manual, standard in (("golden_emotions_compact", "gt_ov_emotions"),
                              ("dominant_DEC_final", "gt_dominant_emotion"), ("golden_vad", "final_VAD")):
         if record.get(manual) is not None and standard in record and record[manual] != record[standard]:
-            raise ValueError("Conflicting legacy anchor GT; use huggingface_dataset_release annotations and rerun inference. Historical recognition scores are not comparable.")
+            raise ValueError("Conflicting anchor targets; use the published release information JSON and rerun inference.")
 
 
 def validate_input_signature(payload: dict, path: Path | None) -> None:

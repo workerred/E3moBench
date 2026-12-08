@@ -1,0 +1,13 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VAD Pairwise Annotation</title><link rel="stylesheet" href="{{ url_for('static',filename='css/style.css') }}"></head>
+<body><main class="container" data-pool="{{ pool_type }}" data-dimension="{{ dimension }}">
+<header><h1>{{ pool_type_label }} · {{ dimension_label }}</h1><p>Annotator: {{ annotator_id }}</p><button id="logout" class="btn-secondary">Log out</button></header>
+<p id="perspectiveInstruction"></p><p id="dimensionInstruction"></p>
+<p>Watch and listen to both videos. Compare only the selected dimension. Choose Similar when there is no clear difference.</p>
+<h2 id="question">Loading the next pair…</h2><p id="status" role="status"></p>
+<section id="pair" class="videos-section" hidden><div class="video-container"><h3>Video A</h3><video id="video1" controls preload="metadata"></video><p id="subtitle1"></p></div>
+<div class="video-container"><h3>Video B</h3><video id="video2" controls preload="metadata"></video><p id="subtitle2"></p></div></section>
+<section id="answers" hidden><div class="result-buttons"><button class="btn-result" data-result="video1_greater">Video A Higher</button>
+<button class="btn-result" data-result="draw">Similar</button><button class="btn-result" data-result="video2_greater">Video B Higher</button></div>
+<button id="submit" class="btn-primary" disabled>Submit comparison</button></section><button id="retry" class="btn-secondary" hidden>Try again</button><p id="count"></p>
+</main><script src="{{ url_for('static',filename='js/comparison.js') }}"></script></body></html>

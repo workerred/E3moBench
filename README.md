@@ -37,11 +37,11 @@
 
 
 
-[**Paper**](https://arxiv.org/abs/2608.10796) · [**Dataset**](#dataset) · [**Inference**](#inference) · [**Evaluation**](#evaluation) · [**Citation**](#citation)
+[**Paper**](https://arxiv.org/abs/2608.10796) · [**Dataset**](#dataset) · [**Inference**](#inference) · [**Evaluation**](#evaluation) · [**BPA & VAD Annotation**](#bpa) · [**Citation**](#citation)
 
 </div>
 
-<!-- Figure slot: use Figure 1 from the revised manuscript. See assets/README.md. -->
+<!-- Project overview figure. See assets/README.md for image filenames. -->
 <p align="center">
   <img src="assets/Teaser.png" alt="E3mo-Bench overview: examples, benchmark results, and E3mo-Score" width="100%">
 </p>
@@ -57,7 +57,7 @@ The benchmark contains **2,176 videos** and **10,122 question-answer pairs**, co
 
 The paper introduces **Bayesian Pairwise Alignment (BPA)** to recover anchor-referenced VAD scores from sparse comparisons, and **E<sup>3</sup>mo-Score**, a training-free committee-based agent for VAD estimation.
 
-**This initial code release contains reference inference and evaluation code.** The Qwen2.5-Omni implementation is a starting point for benchmarking your own model. BPA annotation tools and the E<sup>3</sup>mo-Score agent are described in the paper and are outside this initial code package.
+**The code release includes reference inference and evaluation, along with the core BPA logic shared by human VAD annotation and E<sup>3</sup>mo-Score.** We provide a human VAD annotation system as a concrete implementation example of this shared framework.
 
 <a id="release"></a>
 
@@ -65,6 +65,7 @@ The paper introduces **Bayesian Pairwise Alignment (BPA)** to recover anchor-ref
 
 <!-- Dates below indicate README announcement dates; update them to match the public release timeline. -->
 
+- [2026/12/8] 🔥 We release the [human VAD annotation code](vad_annotation_code/README.md), demonstrating the core **BPA** logic underlying both human annotation and **E<sup>3</sup>mo-Score**.
 - [2026/12/7] 🤗 We release the [E<sup>3</sup>mo-Bench dataset](https://huggingface.co/datasets/Workerred/E3mo-Bench) on Huggingface.
 - [2026/12/6] 🔥 We release the [reference inference code](inference_code/README.md) for both evoked and expressed emotion understanding across all benchmark tasks.
 - [2026/12/3] 🔥 We release the [reference inference code](inference_code/README.md) for both evoked and expressed emotion understanding across all benchmark tasks.
@@ -105,8 +106,39 @@ Perception questions cover emotion, valence, arousal, and dominance. Recognition
 1. Download the dataset from [Hugging Face](https://huggingface.co/datasets/Workerred/E3mo-Bench); see the [data layout and field definitions](docs/DATASET.md).
 2. Follow the [inference guide](inference_code/README.md) to install the environment, validate inputs, and run either all tasks or an individual task.
 3. Follow the [evaluation guide](evaluation_code/README.md) to score OV predictions, perception answers, and VAD estimates.
+4. Explore the shared BPA framework through the [human VAD annotation example](vad_annotation_code/README.md).
 
 All example paths are placeholders. Replace them with your dataset, checkpoint, and output locations.
+
+<a id="bpa"></a>
+
+## 🧠 BPA & VAD Annotation
+
+**BPA** is the shared framework behind **human VAD annotation** and **E<sup>3</sup>mo-Score**. It converts pairwise judgments into anchor-referenced continuous VAD scores through adaptive pair scheduling, reliability-aware Bayesian optimization, and uncertainty estimation.
+
+<p align="center">
+  <img src="assets/e3mo_score.png" alt="E3mo-Score framework built on Bayesian Pairwise Alignment" width="100%">
+</p>
+
+We open-source the **core BPA logic**, using [human VAD annotation](vad_annotation_code/README.md) as an implementation example. The example includes a web interface for comparing two videos, exploration/Anchor/Bridge scheduling, fixed human Anchors, and joint estimation of VAD scores, annotator reliability, and the tie margin. E<sup>3</sup>mo-Score applies the same BPA framework to judgments produced by an MLLM committee.
+
+After completing the [setup and data configuration](vad_annotation_code/README.md), start the annotation website:
+
+```bash
+cd vad_annotation_code
+python app.py
+```
+
+After collecting comparisons for the VAD subtasks, run the following in another terminal from the repository root:
+
+```bash
+cd vad_annotation_code
+python tools/run_nightly_mle.py --force
+python tools/export_dimension_scores_with_base_info.py
+python tools/build_pair2score_vad_exports.py
+```
+
+See [vad_annotation_code/README.md](vad_annotation_code/README.md) for configuration, website usage, and export details.
 
 <a id="inference"></a>
 
@@ -134,11 +166,6 @@ See [evaluation_code/README.md](evaluation_code/README.md) for commands and metr
 
 See the [paper](https://arxiv.org/abs/2608.10796) for more details of benchmark experiments and E<sup>3</sup>mo-Score results. When comparing against a published table, match its dataset revision, model coverage, and OV averaging convention. -->
 
-<!-- Optional paper-method figure. This is an illustration, not an agent entry point:
-<p align="center">
-  <img src="assets/e3mo_score.png" alt="BPA and E3mo-Score framework" width="100%">
-</p>
--->
 
 <a id="citation"></a>
 

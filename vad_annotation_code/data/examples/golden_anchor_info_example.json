@@ -1,0 +1,8 @@
+[
+  {
+    "id": 0,
+    "video": "0.mp4",
+    "golden_score": 6.8,
+    "reference_vad": {"valence": 0.72, "arousal": 0.31, "dominance": 0.65}
+  }
+]

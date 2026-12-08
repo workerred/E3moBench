@@ -1,0 +1,11 @@
+[
+  {
+    "id": 0,
+    "old_id": 10001,
+    "dataset": "DATASET_A",
+    "video": "0.mp4",
+    "sample_video_name": "0.mp4",
+    "sample_id": 0,
+    "reference_vad": {"valence": 0.21, "arousal": 0.63, "dominance": 0.48}
+  }
+]

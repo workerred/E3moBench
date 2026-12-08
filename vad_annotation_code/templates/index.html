@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Human VAD Pairwise Annotation</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <div class="login-card">
+            <h1>Human VAD Pairwise Annotation</h1>
+            <p class="subtitle">Select an emotion perspective, annotator ID, and one VAD dimension. Evoked concerns your response as a viewer; expressed concerns the emotion displayed by people in the video.</p>
+
+            <form id="loginForm">
+                <div class="form-group">
+                    <label for="poolType">Emotion Pool</label>
+                    <select id="poolType" name="poolType" required>
+                        {% for key, label in pool_types.items() %}
+                        <option value="{{ key }}">{{ label }}</option>
+                        {% endfor %}
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="annotatorId">Annotator ID</label>
+                    <input id="annotatorId" name="annotatorId" type="text" required autocomplete="off" placeholder="e.g. user_01">
+                </div>
+
+                <div class="form-group">
+                    <label for="dimension">VAD Dimension</label>
+                    <select id="dimension" name="dimension" required>
+                        {% for dim_key, dim_label in dimensions.items() %}
+                        <option value="{{ dim_key }}">{{ dim_label }}</option>
+                        {% endfor %}
+                    </select>
+                </div>
+
+                <p class="hint-text">You will compare two videos on a single dimension. Watch and listen to both; select Similar when there is no clear difference.</p>
+
+                <div id="messageArea" class="message-area"></div>
+                <button type="submit" class="btn-primary" id="startBtn">Start Annotation</button>
+            </form>
+        </div>
+    </div>
+
+    <script>
+        const form = document.getElementById("loginForm");
+        const messageArea = document.getElementById("messageArea");
+        const startBtn = document.getElementById("startBtn");
+
+        function showMessage(text, type) {
+            messageArea.textContent = text;
+            messageArea.className = `message-area message-${type}`;
+            messageArea.style.display = "block";
+        }
+
+        form.addEventListener("submit", async (event) => {
+            event.preventDefault();
+
+            const payload = {
+                pool_type: document.getElementById("poolType").value,
+                annotator_id: document.getElementById("annotatorId").value.trim(),
+                dimension: document.getElementById("dimension").value
+            };
+
+            startBtn.disabled = true;
+            startBtn.textContent = "Starting...";
+
+            try {
+                const response = await fetch("/api/start_session", {
+                    method: "POST",
+                    headers: { "Content-Type": "application/json" },
+                    body: JSON.stringify(payload)
+                });
+                const data = await response.json();
+
+                if (!data.success) {
+                    throw new Error(data.error || "Failed to start the annotation session.");
+                }
+
+                showMessage(
+                    `${data.pool_type} / ${data.dimension} is ready with ${data.total_videos} videos; total submitted comparisons by this annotator: ${data.annotator_total_annotations}.`,
+                    "success"
+                );
+
+                setTimeout(() => {
+                    window.location.href = "/comparison";
+                }, 600);
+            } catch (error) {
+                showMessage(error.message, "error");
+                startBtn.disabled = false;
+                startBtn.textContent = "Start Annotation";
+            }
+        });
+    </script>
+</body>
+</html>
